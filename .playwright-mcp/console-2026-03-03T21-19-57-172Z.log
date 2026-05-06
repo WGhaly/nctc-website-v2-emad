@@ -1,0 +1,253 @@
+[     318ms] [ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="/Documents...">
+                <SegmentTrieNode>
+                <Home>
+                  <main className="w-full ove...">
+                    <Navigation>
+                    <HeroSection>
+                      <section className="relative w..." style={{...}}>
+                        <div className="absolute i...">
+                          <div>
+                          <svg>
+                          <motion.div className="absolute w..." initial={{x:"22.7388...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(22.73889539617703%) translateY(26.34775403349102%)"
+-                               transform: "translateX(23.4238%) translateY(91.9282%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"13.4864...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(13.486447302389626%) translateY(99.21754909779462%)"
+-                               transform: "translateX(5.61543%) translateY(19.6337%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"83.2964...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(83.29647118410746%) translateY(50.286042439388865%)"
+-                               transform: "translateX(19.2785%) translateY(78.7472%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"7.04325...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(7.043256999544822%) translateY(4.991260256493146%)"
+-                               transform: "translateX(74.8473%) translateY(9.68092%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"99.5968...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(99.59681519137263%) translateY(66.40008391768116%)"
+-                               transform: "translateX(72.5452%) translateY(85.2297%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"92.3620...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(92.36206080639711%) translateY(87.78968716650233%)"
+-                               transform: "translateX(11.0955%) translateY(84.8893%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"23.4540...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(23.454073857756708%) translateY(98.84690942831844%)"
+-                               transform: "translateX(80.4713%) translateY(21.8817%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"7.67546...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(7.675468993495982%) translateY(41.67292619099412%)"
+-                               transform: "translateX(12.886%) translateY(17.6004%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"26.7052...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(26.705238368131624%) translateY(36.939727890817984%)"
+-                               transform: "translateX(57.9981%) translateY(70.5322%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"54.7498...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(54.74983723685577%) translateY(59.96619841912009%)"
+-                               transform: "translateX(33.3752%) translateY(72.7652%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"85.6590...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(85.65905047432553%) translateY(63.231465304486925%)"
+-                               transform: "translateX(15.9654%) translateY(67.0292%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"33.7096...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(33.70969415214301%) translateY(62.67139275348351%)"
+-                               transform: "translateX(89.8152%) translateY(3.70954%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"99.2989...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(99.29899263994105%) translateY(25.02222458882478%)"
+-                               transform: "translateX(41.0366%) translateY(91.3848%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"8.81461...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(8.814613949811157%) translateY(71.17453477709527%)"
+-                               transform: "translateX(49.8271%) translateY(48.6372%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"24.4232...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(24.42328339434301%) translateY(2.2507954541182484%)"
+-                               transform: "translateX(64.6171%) translateY(2.96177%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"5.33032...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(5.330324609556792%) translateY(40.105577588714766%)"
+-                               transform: "translateX(3.32998%) translateY(21.8539%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"46.6004...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(46.60047775500752%) translateY(5.253184290646573%)"
+-                               transform: "translateX(40.9306%) translateY(95.2334%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"71.0550...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(71.05506074810035%) translateY(96.71808638708703%)"
+-                               transform: "translateX(79.9347%) translateY(21.7333%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"82.3513...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(82.35131982106545%) translateY(36.66601663326645%)"
+-                               transform: "translateX(22.1864%) translateY(9.11969%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          <motion.div className="absolute w..." initial={{x:"26.8729...", ...}} animate={{y:[...], ...}} ...>
+                            <div
+                              className="absolute w-1 h-1 bg-blue-500 rounded-full opacity-60"
+                              style={{
++                               opacity: 0
+-                               opacity: "0"
++                               transform: "translateX(26.872940183892734%) translateY(61.390995062537336%)"
+-                               transform: "translateX(12.1027%) translateY(54.3043%)"
+                              }}
+                              ref={function useMotionRef.useCallback}
+                            >
+                        ...
+                    ...
+              ...
+            ...
+ @ http://localhost:3000/_next/static/chunks/fd223_next_dist_6563de29._.js:3127

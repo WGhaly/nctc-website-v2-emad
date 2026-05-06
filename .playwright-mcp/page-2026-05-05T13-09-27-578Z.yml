@@ -1,0 +1,1029 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "NCTC" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img "NCTC" [ref=e6]
+  - main [ref=e7]:
+    - generic [ref=e13]:
+      - img "NCTC - National Center of Technology Commercialization" [ref=e15]
+      - heading "From Research to Real Impact" [level=1] [ref=e16]:
+        - text: From Research to
+        - generic [ref=e17]: Real Impact
+      - paragraph [ref=e19]: Connecting Research, Innovation, and Industry
+      - paragraph [ref=e20]: Egypt's National Center for Technology Commercialization transforms research outcomes into real-world technologies by uniting researchers, universities, industry leaders, and investors.
+      - generic [ref=e21]:
+        - link "Get In Touch" [ref=e22] [cursor=pointer]:
+          - /url: /contact
+          - text: Get In Touch
+          - img [ref=e23]
+        - link "Explore Services" [ref=e25] [cursor=pointer]:
+          - /url: "#commercialization-services"
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - generic [ref=e32]: Who We Are
+        - heading "Egypt's Bridge Between Research and Market" [level=2] [ref=e33]
+        - paragraph [ref=e34]: NCTC connects researchers, universities, and industry partners through structured commercialization pathways — turning Egyptian innovation into economic impact.
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - img [ref=e39]
+          - generic [ref=e42]: Mission
+          - heading "Enabling Research Commercialization" [level=3] [ref=e43]
+          - paragraph [ref=e44]: We provide structured pathways, digital tools, and national partnerships that connect knowledge creators with industry and investment — transforming academic discoveries into market-ready solutions that drive economic growth.
+        - generic [ref=e45]:
+          - img [ref=e48]
+          - generic [ref=e51]: Vision
+          - heading "Regional Leadership in Innovation" [level=3] [ref=e52]
+          - paragraph [ref=e53]: To position Egypt as a regional leader in technology commercialization, where research-driven innovation fuels sustainable economic growth, industrial advancement, and societal impact — competing globally and creating lasting value.
+      - generic [ref=e54]:
+        - img [ref=e57]
+        - generic [ref=e59]:
+          - generic [ref=e60]: Why NCTC
+          - heading "Unlocking Egypt's Research Potential" [level=3] [ref=e61]
+          - paragraph [ref=e62]: Egypt holds a vast reserve of untapped research, patents, and technical expertise across its universities and research centers. NCTC ensures that Egyptian innovation does not remain confined to labs — but reaches industries, markets, and communities where it creates measurable value.
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - heading "The Commercialization Journey" [level=2] [ref=e67]
+        - paragraph [ref=e69]: A collaborative ecosystem connecting researchers, technology offices, NCTC, and industry to transform innovations into market-ready solutions.
+      - generic [ref=e70]:
+        - generic [ref=e72]:
+          - generic [ref=e74]: "1"
+          - generic [ref=e76]:
+            - img [ref=e78]
+            - heading "Researcher / Inventor" [level=3] [ref=e80]
+            - paragraph [ref=e81]: Creating inventions and innovations that solve critical issues for the industry, developing cutting-edge technologies and solutions.
+        - generic [ref=e82]:
+          - generic [ref=e84]: "2"
+          - generic [ref=e86]:
+            - img [ref=e88]
+            - heading "OTC (Office of Technology Commercialization)" [level=3] [ref=e90]
+            - paragraph [ref=e91]: Intakes research from inventors and builds a comprehensive portfolio, working with entities and industry to enable commercialization opportunities.
+        - generic [ref=e92]:
+          - generic [ref=e94]: "3"
+          - generic [ref=e96]:
+            - img [ref=e98]
+            - heading "NCTC (National Center of Technology Commercialization)" [level=3] [ref=e102]
+            - paragraph [ref=e103]: Builds the infrastructure, frameworks, and governance. Intakes work from OTCs and provides standardized processes and platforms to enable efficient commercialization.
+        - generic [ref=e104]:
+          - generic [ref=e106]: "4"
+          - generic [ref=e108]:
+            - img [ref=e110]
+            - heading "Industry" [level=3] [ref=e112]
+            - paragraph [ref=e113]: Enterprises willing to license inventions and engage in commercialization activities with NCTC, OTCs, and researchers to access advanced technologies.
+      - link "Discover How the Platform Works →" [ref=e115] [cursor=pointer]:
+        - /url: /contact
+        - text: Discover How the Platform Works
+        - generic [ref=e116]: →
+    - generic [ref=e119]:
+      - generic [ref=e120]:
+        - paragraph [ref=e121]: IP Commercialization Services
+        - heading "From Invention to Market. We Get You There." [level=2] [ref=e122]
+        - paragraph [ref=e123]: Nine end-to-end services covering every stage of the commercialization journey — from strategic planning and IP valuation to negotiated licensing deals and venture launches. Supported by Egypt's leading innovation alliance.
+      - generic [ref=e124]:
+        - generic [ref=e126] [cursor=pointer]:
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - img [ref=e130]
+              - generic [ref=e134]: "01"
+            - img [ref=e135]
+          - heading "Commercialization Pathway Assessment" [level=3] [ref=e137]
+          - paragraph [ref=e138]: Find the best route to market
+        - generic [ref=e141] [cursor=pointer]:
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - img [ref=e145]
+              - generic [ref=e147]: "02"
+            - img [ref=e148]
+          - heading "IP Valuation" [level=3] [ref=e150]
+          - paragraph [ref=e151]: Know what your innovation is worth
+        - generic [ref=e154] [cursor=pointer]:
+          - generic [ref=e155]:
+            - generic [ref=e156]:
+              - img [ref=e158]
+              - generic [ref=e163]: "03"
+            - img [ref=e164]
+          - heading "Licensee Identification & Profiling" [level=3] [ref=e166]
+          - paragraph [ref=e167]: Find the right commercial partner
+        - generic [ref=e170] [cursor=pointer]:
+          - generic [ref=e171]:
+            - generic [ref=e172]:
+              - img [ref=e174]
+              - generic [ref=e177]: "04"
+            - img [ref=e178]
+          - heading "Sales & Marketing Materials" [level=3] [ref=e180]
+          - paragraph [ref=e181]: Present your innovation professionally
+        - generic [ref=e184] [cursor=pointer]:
+          - generic [ref=e185]:
+            - generic [ref=e186]:
+              - img [ref=e188]
+              - generic [ref=e190]: "05"
+            - img [ref=e191]
+          - heading "Licensee Approach & Engagement" [level=3] [ref=e193]
+          - paragraph [ref=e194]: Open the right commercial doors
+        - generic [ref=e197] [cursor=pointer]:
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - img [ref=e201]
+              - generic [ref=e203]: "06"
+            - img [ref=e204]
+          - heading "Drafting Licensing Agreement" [level=3] [ref=e206]
+          - paragraph [ref=e207]: Protect your interests in writing
+        - generic [ref=e210] [cursor=pointer]:
+          - generic [ref=e211]:
+            - generic [ref=e212]:
+              - img [ref=e214]
+              - generic [ref=e219]: "07"
+            - img [ref=e220]
+          - heading "Licensing Negotiation" [level=3] [ref=e222]
+          - paragraph [ref=e223]: Close the deal with confidence
+        - generic [ref=e226] [cursor=pointer]:
+          - generic [ref=e227]:
+            - generic [ref=e228]:
+              - img [ref=e230]
+              - generic [ref=e235]: "08"
+            - img [ref=e236]
+          - heading "Startup & Spin-Off Support" [level=3] [ref=e238]
+          - paragraph [ref=e239]: Turn research into a venture
+        - generic [ref=e242] [cursor=pointer]:
+          - generic [ref=e243]:
+            - generic [ref=e244]:
+              - img [ref=e246]
+              - generic [ref=e248]: "09"
+            - img [ref=e249]
+          - heading "Financial & Economic Feasibility Study" [level=3] [ref=e251]
+          - paragraph [ref=e252]: Validate commercial viability rigorously
+      - generic [ref=e254]:
+        - generic [ref=e255]:
+          - paragraph [ref=e256]: Ready to commercialize your technology?
+          - paragraph [ref=e257]: Individual services or full end-to-end programme — we tailor the engagement to your needs.
+        - link "Start Your Journey" [ref=e258] [cursor=pointer]:
+          - /url: /contact
+          - text: Start Your Journey
+          - img [ref=e259]
+      - generic [ref=e261]:
+        - paragraph [ref=e262]: Alliance Members Supporting This Service
+        - generic [ref=e263]:
+          - generic [ref=e264]:
+            - text: Progressio
+            - generic [ref=e265]: — Strategy & Technical Review
+          - generic [ref=e266]:
+            - text: Entelaq
+            - generic [ref=e267]: — Market Research
+          - generic [ref=e268]:
+            - text: Lumens
+            - generic [ref=e269]: — Marketing & Creative
+          - generic [ref=e270]:
+            - text: Falak
+            - generic [ref=e271]: — Venture Capital
+          - generic [ref=e272]:
+            - text: Sequence
+            - generic [ref=e273]: — Venture Capital
+          - generic [ref=e274]:
+            - text: Glint
+            - generic [ref=e275]: — Venture Capital
+          - generic [ref=e276]:
+            - text: MO4
+            - generic [ref=e277]: — Media & Communications
+    - generic [ref=e280]:
+      - generic [ref=e281]:
+        - paragraph [ref=e282]: OTC Legal Toolbox
+        - heading "Legal Tools for Every Stage of Your Journey" [level=2] [ref=e283]
+        - paragraph [ref=e284]: Professional legal frameworks prepared by the NCTC team to protect inventors, researchers, and institutions across the entire innovation lifecycle — from first disclosure to signed licensing deal.
+      - generic [ref=e285]:
+        - generic [ref=e287]:
+          - generic [ref=e288]:
+            - generic [ref=e289]:
+              - img [ref=e291]
+              - generic [ref=e293]:
+                - paragraph [ref=e294]: Stage 1
+                - paragraph [ref=e295]: Protecting Confidential Discussions
+            - generic [ref=e296]: NDA
+          - heading "Non-Disclosure Agreement" [level=3] [ref=e297]
+          - paragraph [ref=e298]: Legally binds parties to confidentiality before sharing sensitive research, IP details, or commercial information. The essential first document for any serious innovation discussion.
+          - generic [ref=e299]:
+            - paragraph [ref=e300]: When to Use
+            - generic [ref=e301]:
+              - img [ref=e302]
+              - paragraph [ref=e305]: Before sharing unpublished research with potential licensees
+            - generic [ref=e306]:
+              - img [ref=e307]
+              - paragraph [ref=e310]: When entering industry collaboration discussions
+            - generic [ref=e311]:
+              - img [ref=e312]
+              - paragraph [ref=e315]: Prior to any investor pitch or funding conversation
+            - generic [ref=e316]:
+              - img [ref=e317]
+              - paragraph [ref=e320]: Between co-inventors or external consultants
+          - link "Request NDA Template" [ref=e321] [cursor=pointer]:
+            - /url: /contact
+            - img [ref=e322]
+            - text: Request NDA Template
+            - img [ref=e325]
+        - generic [ref=e328]:
+          - generic [ref=e329]:
+            - generic [ref=e330]:
+              - img [ref=e332]
+              - generic [ref=e334]:
+                - paragraph [ref=e335]: Stage 2
+                - paragraph [ref=e336]: Documenting Your Invention
+            - generic [ref=e337]: IDF
+          - heading "Invention Disclosure Form" [level=3] [ref=e338]
+          - paragraph [ref=e339]: The formal mechanism for inventors to disclose a new invention to their Technology Transfer Office. Captures technical details, IP status, prior disclosures, funding sources, and commercialization potential.
+          - generic [ref=e340]:
+            - paragraph [ref=e341]: When to Use
+            - generic [ref=e342]:
+              - img [ref=e343]
+              - paragraph [ref=e346]: When you've created something novel worth protecting
+            - generic [ref=e347]:
+              - img [ref=e348]
+              - paragraph [ref=e351]: Before filing a patent application
+            - generic [ref=e352]:
+              - img [ref=e353]
+              - paragraph [ref=e356]: To trigger the institutional IP evaluation process
+            - generic [ref=e357]:
+              - img [ref=e358]
+              - paragraph [ref=e361]: Required to access NCTC commercialization services
+          - link "Request IDF Template" [ref=e362] [cursor=pointer]:
+            - /url: /contact
+            - img [ref=e363]
+            - text: Request IDF Template
+            - img [ref=e366]
+        - generic [ref=e369]:
+          - generic [ref=e370]:
+            - generic [ref=e371]:
+              - img [ref=e373]
+              - generic [ref=e378]:
+                - paragraph [ref=e379]: Stage 3
+                - paragraph [ref=e380]: Governing Research Material Transfers
+            - generic [ref=e381]: MTA
+          - heading "Material Transfer Agreement" [level=3] [ref=e382]
+          - paragraph [ref=e383]: Governs the transfer of tangible research materials between organizations. Defines permitted uses, ownership of derivatives, IP rights, and liability. Critical for preventing unintentional IP loss.
+          - generic [ref=e384]:
+            - paragraph [ref=e385]: When to Use
+            - generic [ref=e386]:
+              - img [ref=e387]
+              - paragraph [ref=e390]: Transferring biological samples, chemicals, or prototypes to collaborators
+            - generic [ref=e391]:
+              - img [ref=e392]
+              - paragraph [ref=e395]: Receiving materials from industry for joint research
+            - generic [ref=e396]:
+              - img [ref=e397]
+              - paragraph [ref=e400]: Sharing research tools or reagents with other institutions
+            - generic [ref=e401]:
+              - img [ref=e402]
+              - paragraph [ref=e405]: Any physical exchange with commercial implications
+          - link "Request MTA Template" [ref=e406] [cursor=pointer]:
+            - /url: /contact
+            - img [ref=e407]
+            - text: Request MTA Template
+            - img [ref=e410]
+        - generic [ref=e413]:
+          - generic [ref=e414]:
+            - generic [ref=e415]:
+              - img [ref=e417]
+              - generic [ref=e419]:
+                - paragraph [ref=e420]: Reference Guide
+                - paragraph [ref=e421]: Understanding the Full Framework
+            - generic [ref=e422]: Licensing Guide
+          - heading "Comprehensive Guide to Licensing Agreements" [level=3] [ref=e423]
+          - paragraph [ref=e424]: An in-depth reference covering the structure, terms, and negotiation of technology licensing agreements. From exclusive vs. non-exclusive rights to royalty structures, field-of-use restrictions, and sublicensing provisions.
+          - generic [ref=e425]:
+            - paragraph [ref=e426]: When to Use
+            - generic [ref=e427]:
+              - img [ref=e428]
+              - paragraph [ref=e431]: Understanding your rights as an inventor in a licensing deal
+            - generic [ref=e432]:
+              - img [ref=e433]
+              - paragraph [ref=e436]: Reference guide for TTO staff structuring agreements
+            - generic [ref=e437]:
+              - img [ref=e438]
+              - paragraph [ref=e441]: Preparation before entering licensing negotiations
+            - generic [ref=e442]:
+              - img [ref=e443]
+              - paragraph [ref=e446]: Educating stakeholders on commercialization structures
+          - link "Request Licensing Guide" [ref=e447] [cursor=pointer]:
+            - /url: /contact
+            - img [ref=e448]
+            - text: Request Licensing Guide
+            - img [ref=e451]
+      - generic [ref=e454]:
+        - generic [ref=e455]:
+          - paragraph [ref=e456]: Need a custom legal document or legal advice?
+          - paragraph [ref=e457]: Our team provides tailored legal support for complex IP and commercialization matters.
+        - link "Contact Legal Team" [ref=e458] [cursor=pointer]:
+          - /url: /contact
+          - text: Contact Legal Team
+          - img [ref=e459]
+    - generic [ref=e461]:
+      - generic [ref=e463]:
+        - heading "Innovation Ecosystem" [level=2] [ref=e464]
+        - paragraph [ref=e465]: A collaborative network of key stakeholders driving technology commercialization. Click any node to explore roles and connections.
+      - generic [ref=e468]:
+        - generic [ref=e474] [cursor=pointer]:
+          - img [ref=e477]
+          - generic [ref=e479]: Industry
+        - generic [ref=e480] [cursor=pointer]:
+          - img [ref=e483]
+          - generic [ref=e487]: OTCs
+        - generic [ref=e488] [cursor=pointer]:
+          - img [ref=e491]
+          - generic [ref=e494]: VCs
+        - generic [ref=e495] [cursor=pointer]:
+          - img [ref=e498]
+          - generic [ref=e500]: Government (NCTC)
+        - generic [ref=e501] [cursor=pointer]:
+          - img [ref=e504]
+          - generic [ref=e509]: Researchers
+        - generic [ref=e510] [cursor=pointer]:
+          - img [ref=e513]
+          - generic [ref=e516]: Research Centers & Universities
+    - generic [ref=e522]:
+      - generic [ref=e523]:
+        - heading "Innovation Clusters" [level=2] [ref=e524]
+        - paragraph [ref=e526]: NCTC organizes technologies across six strategic innovation clusters, each aligned with Egypt's national priorities.
+      - generic [ref=e527]:
+        - generic [ref=e529] [cursor=pointer]:
+          - img [ref=e532]
+          - heading "Engineering & Advanced Manufacturing" [level=3] [ref=e543]
+          - paragraph [ref=e544]: Mechanical, electrical, civil, and industrial engineering. Robotics, HVAC systems, power systems, construction materials, process optimization, and advanced materials including composites and metamaterials.
+        - generic [ref=e547] [cursor=pointer]:
+          - img [ref=e550]
+          - heading "Information & Communication Technology (ICT)" [level=3] [ref=e553]
+          - paragraph [ref=e554]: Software development, AI and machine learning, cybersecurity, telecommunications (5G, IoT), and data science including big data analytics and cloud computing.
+        - generic [ref=e557] [cursor=pointer]:
+          - img [ref=e560]
+          - heading "Life Sciences & Biotechnology" [level=3] [ref=e562]
+          - paragraph [ref=e563]: Pharmaceuticals, medical devices, diagnostics, bioinformatics including genomic analysis, and agricultural biotech such as crop improvement and biopesticides.
+        - generic [ref=e566] [cursor=pointer]:
+          - img [ref=e569]
+          - heading "Physical Sciences & Chemistry" [level=3] [ref=e573]
+          - paragraph [ref=e574]: Nanotechnology, advanced materials (graphene, smart materials), chemical processes, energy storage (batteries, supercapacitors), photonics, and organic chemistry including polymers and novel molecules.
+        - generic [ref=e577] [cursor=pointer]:
+          - img [ref=e580]
+          - heading "Health & Medical Sciences" [level=3] [ref=e582]
+          - paragraph [ref=e583]: Clinical innovations, digital health (telemedicine, health monitoring), medical imaging, therapeutics (gene therapy, immunotherapy), and public health technologies including vaccine delivery systems.
+        - generic [ref=e586] [cursor=pointer]:
+          - img [ref=e589]
+          - heading "Environmental & Energy Sciences" [level=3] [ref=e592]
+          - paragraph [ref=e593]: Renewable energy (solar, wind), clean tech (carbon capture, pollution control), water treatment, sustainability solutions (waste-to-energy, circular economy), and climate tech.
+      - generic [ref=e595]:
+        - paragraph [ref=e596]: Each cluster has dedicated resources, experts, and industry partners
+        - link "Browse Technologies by Cluster →" [ref=e597] [cursor=pointer]:
+          - /url: /contact
+          - text: Browse Technologies by Cluster
+          - generic [ref=e598]: →
+    - generic [ref=e601]:
+      - generic [ref=e602]:
+        - generic [ref=e603]:
+          - paragraph [ref=e604]: Innovation Portfolio
+          - heading "Technologies Ready for Industry" [level=2] [ref=e605]
+          - paragraph [ref=e606]: ASRT-funded inventions assessed for Technology, Market, and Commercialization readiness. Available for licensing, joint development, or spin-off.
+        - generic [ref=e607]:
+          - paragraph [ref=e608]: Total Portfolio
+          - paragraph [ref=e609]: 8 technologies
+      - generic [ref=e610]:
+        - generic [ref=e613]:
+          - generic [ref=e614]:
+            - generic [ref=e615]: Medical Devices
+            - generic [ref=e616]: Evidence Review
+          - heading "Impedimetric Viral Sensor" [level=3] [ref=e617]
+          - paragraph [ref=e618]: Prof. Rabeay Hassan
+          - paragraph [ref=e619]: Nanomaterial-enhanced point-of-care COVID-19 detection on carbon strips — patent filed
+          - generic [ref=e620]:
+            - generic [ref=e622]: TRL 6
+            - generic [ref=e627]: MRL 3
+            - generic [ref=e632]: CRL 1
+          - link "Inquire About This Technology" [ref=e635] [cursor=pointer]:
+            - /url: /contact
+            - text: Inquire About This Technology
+            - img [ref=e636]
+        - generic [ref=e640]:
+          - generic [ref=e641]:
+            - generic [ref=e642]: Medical Devices
+            - generic [ref=e643]: Evidence Review
+          - heading "Vitamin-D Immunosensor" [level=3] [ref=e644]
+          - paragraph [ref=e645]: Prof. Rabeay Hassan
+          - paragraph [ref=e646]: Nano-impedimetric platform for rapid Vitamin-D deficiency detection in blood — patent filed
+          - generic [ref=e647]:
+            - generic [ref=e649]: TRL 6
+            - generic [ref=e654]: MRL 4
+            - generic [ref=e659]: CRL 2
+          - link "Inquire About This Technology" [ref=e662] [cursor=pointer]:
+            - /url: /contact
+            - text: Inquire About This Technology
+            - img [ref=e663]
+        - generic [ref=e667]:
+          - generic [ref=e668]:
+            - generic [ref=e669]: Agriculture
+            - generic [ref=e670]: Evidence Review
+          - heading "Fusarium Bioherbicide" [level=3] [ref=e671]
+          - paragraph [ref=e672]: Prof. Yasser Shabana
+          - paragraph [ref=e673]: Field-validated granular bioherbicide for sustainable Broomrape control in Faba Bean crops
+          - generic [ref=e674]:
+            - generic [ref=e676]: TRL 5
+            - generic [ref=e681]: MRL 3
+            - generic [ref=e686]: CRL 3
+          - link "Inquire About This Technology" [ref=e689] [cursor=pointer]:
+            - /url: /contact
+            - text: Inquire About This Technology
+            - img [ref=e690]
+        - generic [ref=e694]:
+          - generic [ref=e695]:
+            - generic [ref=e696]: Medical Devices
+            - generic [ref=e697]: Active
+          - heading "Prosthetic Lower Limb" [level=3] [ref=e698]
+          - paragraph [ref=e699]: Ahmed El-Sabbagh
+          - paragraph [ref=e700]: Carbon fiber ESR prosthetic foot localized for Egyptian manufacturing capabilities — TRL 5
+          - generic [ref=e701]:
+            - generic [ref=e703]: TRL 5
+            - generic [ref=e708]: MRL 3
+            - generic [ref=e713]: CRL 2
+          - link "Inquire About This Technology" [ref=e716] [cursor=pointer]:
+            - /url: /contact
+            - text: Inquire About This Technology
+            - img [ref=e717]
+      - generic [ref=e719]:
+        - generic [ref=e720]:
+          - paragraph [ref=e721]: Explore the full innovation portfolio
+          - paragraph [ref=e722]: 8 technologies across Biotechnology, Medical Devices, Agriculture, and more — all with TRL/MRL/CRL assessments.
+        - link "View All Technologies" [ref=e723] [cursor=pointer]:
+          - /url: /technologies
+          - text: View All Technologies
+          - img [ref=e724]
+      - paragraph [ref=e727]:
+        - text: Are you a researcher with a technology ready for commercialization?
+        - link "Submit your technology →" [ref=e728] [cursor=pointer]:
+          - /url: /contact
+    - generic [ref=e731]:
+      - generic [ref=e732]:
+        - heading "The National Digital Platform" [level=2] [ref=e733]
+        - paragraph [ref=e735]: A unified digital ecosystem connecting Egypt's innovation landscape — from research labs to market deployment.
+      - generic [ref=e736]:
+        - generic [ref=e741] [cursor=pointer]:
+          - generic [ref=e742]:
+            - img [ref=e744]
+            - img [ref=e748]
+          - generic [ref=e750]:
+            - heading "C C e e n n t t r r a a l l i i z z e e d d R R e e g g i i s s t t r r y y" [level=4] [ref=e751]:
+              - generic [ref=e753]:
+                - generic [ref=e754]: C
+                - generic [ref=e755]: C
+              - generic [ref=e757]:
+                - generic [ref=e758]: e
+                - generic [ref=e759]: e
+              - generic [ref=e761]:
+                - generic [ref=e762]: "n"
+                - generic [ref=e763]: "n"
+              - generic [ref=e765]:
+                - generic [ref=e766]: t
+                - generic [ref=e767]: t
+              - generic [ref=e769]:
+                - generic [ref=e770]: r
+                - generic [ref=e771]: r
+              - generic [ref=e773]:
+                - generic [ref=e774]: a
+                - generic [ref=e775]: a
+              - generic [ref=e777]:
+                - generic [ref=e778]: l
+                - generic [ref=e779]: l
+              - generic [ref=e781]:
+                - generic [ref=e782]: i
+                - generic [ref=e783]: i
+              - generic [ref=e785]:
+                - generic [ref=e786]: z
+                - generic [ref=e787]: z
+              - generic [ref=e789]:
+                - generic [ref=e790]: e
+                - generic [ref=e791]: e
+              - generic [ref=e793]:
+                - generic [ref=e794]: d
+                - generic [ref=e795]: d
+              - generic [ref=e798]:
+                - generic [ref=e799]: R
+                - generic [ref=e800]: R
+              - generic [ref=e802]:
+                - generic [ref=e803]: e
+                - generic [ref=e804]: e
+              - generic [ref=e806]:
+                - generic [ref=e807]: g
+                - generic [ref=e808]: g
+              - generic [ref=e810]:
+                - generic [ref=e811]: i
+                - generic [ref=e812]: i
+              - generic [ref=e814]:
+                - generic [ref=e815]: s
+                - generic [ref=e816]: s
+              - generic [ref=e818]:
+                - generic [ref=e819]: t
+                - generic [ref=e820]: t
+              - generic [ref=e822]:
+                - generic [ref=e823]: r
+                - generic [ref=e824]: r
+              - generic [ref=e826]:
+                - generic [ref=e827]: "y"
+                - generic [ref=e828]: "y"
+            - paragraph [ref=e829]: Comprehensive database of Egyptian research and innovations.
+        - generic [ref=e834] [cursor=pointer]:
+          - generic [ref=e835]:
+            - img [ref=e837]
+            - img [ref=e840]
+          - generic [ref=e842]:
+            - heading "S S m m a a r r t t S S e e a a r r c c h h & & D D i i s s c c o o v v e e r r y y" [level=4] [ref=e843]:
+              - generic [ref=e845]:
+                - generic [ref=e846]: S
+                - generic [ref=e847]: S
+              - generic [ref=e849]:
+                - generic [ref=e850]: m
+                - generic [ref=e851]: m
+              - generic [ref=e853]:
+                - generic [ref=e854]: a
+                - generic [ref=e855]: a
+              - generic [ref=e857]:
+                - generic [ref=e858]: r
+                - generic [ref=e859]: r
+              - generic [ref=e861]:
+                - generic [ref=e862]: t
+                - generic [ref=e863]: t
+              - generic [ref=e866]:
+                - generic [ref=e867]: S
+                - generic [ref=e868]: S
+              - generic [ref=e870]:
+                - generic [ref=e871]: e
+                - generic [ref=e872]: e
+              - generic [ref=e874]:
+                - generic [ref=e875]: a
+                - generic [ref=e876]: a
+              - generic [ref=e878]:
+                - generic [ref=e879]: r
+                - generic [ref=e880]: r
+              - generic [ref=e882]:
+                - generic [ref=e883]: c
+                - generic [ref=e884]: c
+              - generic [ref=e886]:
+                - generic [ref=e887]: h
+                - generic [ref=e888]: h
+              - generic [ref=e891]:
+                - generic [ref=e892]: "&"
+                - generic [ref=e893]: "&"
+              - generic [ref=e896]:
+                - generic [ref=e897]: D
+                - generic [ref=e898]: D
+              - generic [ref=e900]:
+                - generic [ref=e901]: i
+                - generic [ref=e902]: i
+              - generic [ref=e904]:
+                - generic [ref=e905]: s
+                - generic [ref=e906]: s
+              - generic [ref=e908]:
+                - generic [ref=e909]: c
+                - generic [ref=e910]: c
+              - generic [ref=e912]:
+                - generic [ref=e913]: o
+                - generic [ref=e914]: o
+              - generic [ref=e916]:
+                - generic [ref=e917]: v
+                - generic [ref=e918]: v
+              - generic [ref=e920]:
+                - generic [ref=e921]: e
+                - generic [ref=e922]: e
+              - generic [ref=e924]:
+                - generic [ref=e925]: r
+                - generic [ref=e926]: r
+              - generic [ref=e928]:
+                - generic [ref=e929]: "y"
+                - generic [ref=e930]: "y"
+            - paragraph [ref=e931]: AI-powered matching between technologies and industry needs.
+        - generic [ref=e936] [cursor=pointer]:
+          - generic [ref=e937]:
+            - img [ref=e939]
+            - img [ref=e941]
+          - generic [ref=e943]:
+            - heading "I I P P M M a a n n a a g g e e m m e e n n t t T T o o o o l l s s" [level=4] [ref=e944]:
+              - generic [ref=e946]:
+                - generic [ref=e947]: I
+                - generic [ref=e948]: I
+              - generic [ref=e950]:
+                - generic [ref=e951]: P
+                - generic [ref=e952]: P
+              - generic [ref=e955]:
+                - generic [ref=e956]: M
+                - generic [ref=e957]: M
+              - generic [ref=e959]:
+                - generic [ref=e960]: a
+                - generic [ref=e961]: a
+              - generic [ref=e963]:
+                - generic [ref=e964]: "n"
+                - generic [ref=e965]: "n"
+              - generic [ref=e967]:
+                - generic [ref=e968]: a
+                - generic [ref=e969]: a
+              - generic [ref=e971]:
+                - generic [ref=e972]: g
+                - generic [ref=e973]: g
+              - generic [ref=e975]:
+                - generic [ref=e976]: e
+                - generic [ref=e977]: e
+              - generic [ref=e979]:
+                - generic [ref=e980]: m
+                - generic [ref=e981]: m
+              - generic [ref=e983]:
+                - generic [ref=e984]: e
+                - generic [ref=e985]: e
+              - generic [ref=e987]:
+                - generic [ref=e988]: "n"
+                - generic [ref=e989]: "n"
+              - generic [ref=e991]:
+                - generic [ref=e992]: t
+                - generic [ref=e993]: t
+              - generic [ref=e996]:
+                - generic [ref=e997]: T
+                - generic [ref=e998]: T
+              - generic [ref=e1000]:
+                - generic [ref=e1001]: o
+                - generic [ref=e1002]: o
+              - generic [ref=e1004]:
+                - generic [ref=e1005]: o
+                - generic [ref=e1006]: o
+              - generic [ref=e1008]:
+                - generic [ref=e1009]: l
+                - generic [ref=e1010]: l
+              - generic [ref=e1012]:
+                - generic [ref=e1013]: s
+                - generic [ref=e1014]: s
+            - paragraph [ref=e1015]: Secure documentation and tracking of intellectual property.
+        - generic [ref=e1020] [cursor=pointer]:
+          - generic [ref=e1021]:
+            - img [ref=e1023]
+            - img [ref=e1024]
+          - generic [ref=e1026]:
+            - heading "A A n n a a l l y y t t i i c c s s D D a a s s h h b b o o a a r r d d" [level=4] [ref=e1027]:
+              - generic [ref=e1029]:
+                - generic [ref=e1030]: A
+                - generic [ref=e1031]: A
+              - generic [ref=e1033]:
+                - generic [ref=e1034]: "n"
+                - generic [ref=e1035]: "n"
+              - generic [ref=e1037]:
+                - generic [ref=e1038]: a
+                - generic [ref=e1039]: a
+              - generic [ref=e1041]:
+                - generic [ref=e1042]: l
+                - generic [ref=e1043]: l
+              - generic [ref=e1045]:
+                - generic [ref=e1046]: "y"
+                - generic [ref=e1047]: "y"
+              - generic [ref=e1049]:
+                - generic [ref=e1050]: t
+                - generic [ref=e1051]: t
+              - generic [ref=e1053]:
+                - generic [ref=e1054]: i
+                - generic [ref=e1055]: i
+              - generic [ref=e1057]:
+                - generic [ref=e1058]: c
+                - generic [ref=e1059]: c
+              - generic [ref=e1061]:
+                - generic [ref=e1062]: s
+                - generic [ref=e1063]: s
+              - generic [ref=e1066]:
+                - generic [ref=e1067]: D
+                - generic [ref=e1068]: D
+              - generic [ref=e1070]:
+                - generic [ref=e1071]: a
+                - generic [ref=e1072]: a
+              - generic [ref=e1074]:
+                - generic [ref=e1075]: s
+                - generic [ref=e1076]: s
+              - generic [ref=e1078]:
+                - generic [ref=e1079]: h
+                - generic [ref=e1080]: h
+              - generic [ref=e1082]:
+                - generic [ref=e1083]: b
+                - generic [ref=e1084]: b
+              - generic [ref=e1086]:
+                - generic [ref=e1087]: o
+                - generic [ref=e1088]: o
+              - generic [ref=e1090]:
+                - generic [ref=e1091]: a
+                - generic [ref=e1092]: a
+              - generic [ref=e1094]:
+                - generic [ref=e1095]: r
+                - generic [ref=e1096]: r
+              - generic [ref=e1098]:
+                - generic [ref=e1099]: d
+                - generic [ref=e1100]: d
+            - paragraph [ref=e1101]: Real-time insights into innovation pipeline and trends.
+        - generic [ref=e1106] [cursor=pointer]:
+          - generic [ref=e1107]:
+            - img [ref=e1109]
+            - img [ref=e1114]
+          - generic [ref=e1116]:
+            - heading "C C o o l l l l a a b b o o r r a a t t i i o o n n H H u u b b" [level=4] [ref=e1117]:
+              - generic [ref=e1119]:
+                - generic [ref=e1120]: C
+                - generic [ref=e1121]: C
+              - generic [ref=e1123]:
+                - generic [ref=e1124]: o
+                - generic [ref=e1125]: o
+              - generic [ref=e1127]:
+                - generic [ref=e1128]: l
+                - generic [ref=e1129]: l
+              - generic [ref=e1131]:
+                - generic [ref=e1132]: l
+                - generic [ref=e1133]: l
+              - generic [ref=e1135]:
+                - generic [ref=e1136]: a
+                - generic [ref=e1137]: a
+              - generic [ref=e1139]:
+                - generic [ref=e1140]: b
+                - generic [ref=e1141]: b
+              - generic [ref=e1143]:
+                - generic [ref=e1144]: o
+                - generic [ref=e1145]: o
+              - generic [ref=e1147]:
+                - generic [ref=e1148]: r
+                - generic [ref=e1149]: r
+              - generic [ref=e1151]:
+                - generic [ref=e1152]: a
+                - generic [ref=e1153]: a
+              - generic [ref=e1155]:
+                - generic [ref=e1156]: t
+                - generic [ref=e1157]: t
+              - generic [ref=e1159]:
+                - generic [ref=e1160]: i
+                - generic [ref=e1161]: i
+              - generic [ref=e1163]:
+                - generic [ref=e1164]: o
+                - generic [ref=e1165]: o
+              - generic [ref=e1167]:
+                - generic [ref=e1168]: "n"
+                - generic [ref=e1169]: "n"
+              - generic [ref=e1172]:
+                - generic [ref=e1173]: H
+                - generic [ref=e1174]: H
+              - generic [ref=e1176]:
+                - generic [ref=e1177]: u
+                - generic [ref=e1178]: u
+              - generic [ref=e1180]:
+                - generic [ref=e1181]: b
+                - generic [ref=e1182]: b
+            - paragraph [ref=e1183]: Connect researchers, industry partners, and investors.
+        - generic [ref=e1188] [cursor=pointer]:
+          - generic [ref=e1189]:
+            - img [ref=e1191]
+            - img [ref=e1195]
+          - generic [ref=e1197]:
+            - heading "L L i i c c e e n n s s i i n n g g M M a a n n a a g g e e m m e e n n t t" [level=4] [ref=e1198]:
+              - generic [ref=e1200]:
+                - generic [ref=e1201]: L
+                - generic [ref=e1202]: L
+              - generic [ref=e1204]:
+                - generic [ref=e1205]: i
+                - generic [ref=e1206]: i
+              - generic [ref=e1208]:
+                - generic [ref=e1209]: c
+                - generic [ref=e1210]: c
+              - generic [ref=e1212]:
+                - generic [ref=e1213]: e
+                - generic [ref=e1214]: e
+              - generic [ref=e1216]:
+                - generic [ref=e1217]: "n"
+                - generic [ref=e1218]: "n"
+              - generic [ref=e1220]:
+                - generic [ref=e1221]: s
+                - generic [ref=e1222]: s
+              - generic [ref=e1224]:
+                - generic [ref=e1225]: i
+                - generic [ref=e1226]: i
+              - generic [ref=e1228]:
+                - generic [ref=e1229]: "n"
+                - generic [ref=e1230]: "n"
+              - generic [ref=e1232]:
+                - generic [ref=e1233]: g
+                - generic [ref=e1234]: g
+              - generic [ref=e1237]:
+                - generic [ref=e1238]: M
+                - generic [ref=e1239]: M
+              - generic [ref=e1241]:
+                - generic [ref=e1242]: a
+                - generic [ref=e1243]: a
+              - generic [ref=e1245]:
+                - generic [ref=e1246]: "n"
+                - generic [ref=e1247]: "n"
+              - generic [ref=e1249]:
+                - generic [ref=e1250]: a
+                - generic [ref=e1251]: a
+              - generic [ref=e1253]:
+                - generic [ref=e1254]: g
+                - generic [ref=e1255]: g
+              - generic [ref=e1257]:
+                - generic [ref=e1258]: e
+                - generic [ref=e1259]: e
+              - generic [ref=e1261]:
+                - generic [ref=e1262]: m
+                - generic [ref=e1263]: m
+              - generic [ref=e1265]:
+                - generic [ref=e1266]: e
+                - generic [ref=e1267]: e
+              - generic [ref=e1269]:
+                - generic [ref=e1270]: "n"
+                - generic [ref=e1271]: "n"
+              - generic [ref=e1273]:
+                - generic [ref=e1274]: t
+                - generic [ref=e1275]: t
+            - paragraph [ref=e1276]: Streamlined processes for technology transfer agreements.
+      - generic [ref=e1277]:
+        - heading "Built for Every Stakeholder" [level=3] [ref=e1278]
+        - generic [ref=e1279]:
+          - generic [ref=e1282] [cursor=pointer]:
+            - heading "For Researchers" [level=4] [ref=e1283]
+            - paragraph [ref=e1284]: Showcase your work, connect with industry, and access commercialization support.
+          - generic [ref=e1288] [cursor=pointer]:
+            - heading "For Industry" [level=4] [ref=e1289]
+            - paragraph [ref=e1290]: Discover cutting-edge technologies and connect with Egypt's research ecosystem.
+          - generic [ref=e1294] [cursor=pointer]:
+            - heading "For Investors" [level=4] [ref=e1295]
+            - paragraph [ref=e1296]: Find high-potential innovations ready for market deployment and scaling.
+      - link "Get Early Access →" [ref=e1299] [cursor=pointer]:
+        - /url: /contact
+        - text: Get Early Access
+        - generic [ref=e1300]: →
+    - generic [ref=e1302]:
+      - generic [ref=e1303]:
+        - heading "Collaborative Ecosystem" [level=2] [ref=e1304]
+        - paragraph [ref=e1305]: NCTC brings together Egypt's innovation stakeholders to accelerate technology commercialization and economic impact.
+      - generic [ref=e1306]:
+        - generic [ref=e1308]:
+          - generic [ref=e1313]:
+            - img [ref=e1315]
+            - generic [ref=e1319]: 35+
+            - generic [ref=e1320]: Institutions
+          - generic [ref=e1321]:
+            - heading "Universities & Research Institutions" [level=3] [ref=e1322]
+            - paragraph [ref=e1323]: Generate cutting-edge research and technologies ready for commercialization.
+        - generic [ref=e1326]:
+          - generic [ref=e1331]:
+            - img [ref=e1333]
+            - generic [ref=e1337]: "6"
+            - generic [ref=e1338]: Innovation Clusters
+          - generic [ref=e1339]:
+            - heading "Industry Partners" [level=3] [ref=e1340]
+            - paragraph [ref=e1341]: Provide real-world validation, manufacturing expertise, and market access.
+        - generic [ref=e1344]:
+          - generic [ref=e1349]:
+            - img [ref=e1351]
+            - generic [ref=e1354]: "1"
+            - generic [ref=e1355]: National Platform
+          - generic [ref=e1356]:
+            - heading "Investors & Funds" [level=3] [ref=e1357]
+            - paragraph [ref=e1358]: Support scaling through venture capital, grants, and strategic funding.
+    - generic [ref=e1365]:
+      - generic [ref=e1366]:
+        - heading "Get Involved" [level=2] [ref=e1367]
+        - paragraph [ref=e1369]: Whether you're a researcher, company, investor, or institution — there's a place for you in Egypt's innovation ecosystem.
+      - generic [ref=e1370]:
+        - generic [ref=e1371]:
+          - button [ref=e1372] [cursor=pointer]:
+            - img [ref=e1374]
+          - button [ref=e1376] [cursor=pointer]:
+            - img [ref=e1378]
+          - button [ref=e1381] [cursor=pointer]:
+            - img [ref=e1383]
+          - button [ref=e1386] [cursor=pointer]:
+            - img [ref=e1388]
+        - generic [ref=e1396]:
+          - generic [ref=e1397]:
+            - img [ref=e1399]
+            - heading "For Researchers & Inventors" [level=3] [ref=e1401]
+            - paragraph [ref=e1402]: Submit your technology, access IP support, and connect with industry partners.
+            - link "Commercialize Technology →" [ref=e1403] [cursor=pointer]:
+              - /url: /contact
+          - generic [ref=e1404]:
+            - heading "What You Get:" [level=4] [ref=e1405]
+            - generic [ref=e1406]:
+              - generic [ref=e1408]:
+                - generic [ref=e1409]: ✓
+                - generic [ref=e1410]: TRL/MRL assessment support
+              - generic [ref=e1412]:
+                - generic [ref=e1413]: ✓
+                - generic [ref=e1414]: IP protection and patenting
+              - generic [ref=e1416]:
+                - generic [ref=e1417]: ✓
+                - generic [ref=e1418]: Prior art search and analysis
+              - generic [ref=e1420]:
+                - generic [ref=e1421]: ✓
+                - generic [ref=e1422]: Commercialization pathway support
+      - generic [ref=e1423]:
+        - heading "Ready to Transform Egyptian Innovation?" [level=3] [ref=e1424]
+        - paragraph [ref=e1425]: Contact NCTC to learn more about how you can contribute to Egypt's technology commercialization ecosystem.
+        - link "✉ Contact NCTC" [ref=e1427] [cursor=pointer]:
+          - /url: /contact
+          - generic [ref=e1428]: ✉
+          - text: Contact NCTC
+      - paragraph [ref=e1430]: "\"Building bridges between research excellence and market success\""
+    - generic [ref=e1436]:
+      - generic [ref=e1437]:
+        - generic [ref=e1438]:
+          - img "NCTC" [ref=e1440]
+          - paragraph [ref=e1441]: Egypt's National Center for Technology Commercialization — Transforming research into impact through innovation, collaboration, and excellence.
+          - generic [ref=e1442]:
+            - link "Facebook" [ref=e1443] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e1444]
+            - link "Twitter" [ref=e1446] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e1447]
+            - link "LinkedIn" [ref=e1449] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e1450]
+        - generic [ref=e1454]:
+          - heading "Explore" [level=4] [ref=e1455]
+          - list [ref=e1456]:
+            - listitem [ref=e1457]:
+              - link "About NCTC" [ref=e1458] [cursor=pointer]:
+                - /url: "#about"
+                - img [ref=e1459]
+                - generic [ref=e1461]: About NCTC
+            - listitem [ref=e1462]:
+              - link "How It Works" [ref=e1463] [cursor=pointer]:
+                - /url: "#how-it-works"
+                - img [ref=e1464]
+                - generic [ref=e1466]: How It Works
+            - listitem [ref=e1467]:
+              - link "Innovation Ecosystem" [ref=e1468] [cursor=pointer]:
+                - /url: "#otc-network"
+                - img [ref=e1469]
+                - generic [ref=e1471]: Innovation Ecosystem
+            - listitem [ref=e1472]:
+              - link "Innovation Clusters" [ref=e1473] [cursor=pointer]:
+                - /url: "#clusters"
+                - img [ref=e1474]
+                - generic [ref=e1476]: Innovation Clusters
+            - listitem [ref=e1477]:
+              - link "Digital Platform" [ref=e1478] [cursor=pointer]:
+                - /url: "#platform"
+                - img [ref=e1479]
+                - generic [ref=e1481]: Digital Platform
+        - generic [ref=e1482]:
+          - heading "Get Involved" [level=4] [ref=e1483]
+          - list [ref=e1484]:
+            - listitem [ref=e1485]:
+              - link "For Researchers" [ref=e1486] [cursor=pointer]:
+                - /url: "#get-involved"
+                - img [ref=e1487]
+                - generic [ref=e1489]: For Researchers
+            - listitem [ref=e1490]:
+              - link "For Industry" [ref=e1491] [cursor=pointer]:
+                - /url: "#get-involved"
+                - img [ref=e1492]
+                - generic [ref=e1494]: For Industry
+            - listitem [ref=e1495]:
+              - link "For Investors" [ref=e1496] [cursor=pointer]:
+                - /url: "#get-involved"
+                - img [ref=e1497]
+                - generic [ref=e1499]: For Investors
+            - listitem [ref=e1500]:
+              - link "For Universities" [ref=e1501] [cursor=pointer]:
+                - /url: "#get-involved"
+                - img [ref=e1502]
+                - generic [ref=e1504]: For Universities
+        - generic [ref=e1505]:
+          - heading "Legal" [level=4] [ref=e1506]
+          - list [ref=e1507]:
+            - listitem [ref=e1508]:
+              - link "Privacy Policy" [ref=e1509] [cursor=pointer]:
+                - /url: /privacy
+                - img [ref=e1510]
+                - generic [ref=e1512]: Privacy Policy
+            - listitem [ref=e1513]:
+              - link "Terms of Use" [ref=e1514] [cursor=pointer]:
+                - /url: /terms
+                - img [ref=e1515]
+                - generic [ref=e1517]: Terms of Use
+            - listitem [ref=e1518]:
+              - link "IP & Licensing" [ref=e1519] [cursor=pointer]:
+                - /url: /ip-licensing
+                - img [ref=e1520]
+                - generic [ref=e1522]: IP & Licensing
+            - listitem [ref=e1523]:
+              - link "Contact Us" [ref=e1524] [cursor=pointer]:
+                - /url: "#contact"
+                - img [ref=e1525]
+                - generic [ref=e1527]: Contact Us
+        - generic [ref=e1528]:
+          - heading "Contact" [level=4] [ref=e1529]
+          - generic [ref=e1530]:
+            - generic [ref=e1531] [cursor=pointer]:
+              - img [ref=e1532]
+              - paragraph [ref=e1535]: Egypt
+            - link "info@nctc.eg" [ref=e1536] [cursor=pointer]:
+              - /url: mailto:info@nctc.eg
+              - img [ref=e1537]
+              - generic [ref=e1540]: info@nctc.eg
+            - link "+20 (X) XXXX-XXXX" [ref=e1541] [cursor=pointer]:
+              - /url: tel:+20XXXXXXXXXX
+              - img [ref=e1542]
+              - generic [ref=e1544]: +20 (X) XXXX-XXXX
+      - generic [ref=e1546]:
+        - paragraph [ref=e1547]: © 2026 NCTC. All rights reserved.
+        - paragraph [ref=e1548]: Built with innovation and dedication to Egypt's technological future.
+  - button "Open Next.js Dev Tools" [ref=e1555] [cursor=pointer]:
+    - img [ref=e1556]

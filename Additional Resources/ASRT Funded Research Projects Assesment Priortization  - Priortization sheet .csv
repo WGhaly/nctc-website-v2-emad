@@ -1,0 +1,302 @@
+Submission ID,Respondent ID,Submitted at,Date of Submission,Invention Title,Full Name,Priority by ASRT,Status ,Notes,Link to uploaded evidence ,Evaluation report 
+4aB190X,PdBKb6x,2026-04-16 17:15:52,2026-04-16,AlProtein,Al Pro Bio Technology,1,Needs Further Evidence ,"The uploaded evidence is a file with a bunch of articles, facebook posts, and linkdin posts without actual evidence of TRL, MRL, and CRL ",https://drive.google.com/drive/folders/1TTtb7hBkFzuaSJOR_FIgW_SrAFAeIX4G?usp=drive_link,
+7XbJMJR,vGxkd4X,2026-04-16 17:22:13,2026-04-16,Production of Deep Drawable Thick Steel Blanks 12-14 mm from 16 mm Hot Rolled Plates,ايمان صلاح الدين عثمان المحلاوي Iman Salah Eldin ElMahallawi,2,Needs Further Evidence ,"The uploaded evidence is not suffecient to support the claimed TRL,MRL futher Evidence needs to be uploaded ",https://drive.google.com/drive/folders/1RBFBgZkwi7sSTx_xnpJbuhbGVH16MlME?usp=drive_link,
+o9Epzqe,QKBBx6l,2026-04-11 22:05:21,2021-04-11,Impedimetric Viral Sensor for Rapid Point-of-Care Detection of COVID-19 Based on Nanomaterial-Enhanced Carbon Strips,Rabeay Hassan,3,Needs Further Evidence ,"Patent status unverified — No. 2021/549 per PI submission. Verify filing status and whether the August 2023 open-access publication disclosed anything beyond patent claim scope.
+IP exposure risk — the Nature paper describes full fabrication protocol, materials, and performance data. Any unpatented know-how is now public.",https://drive.google.com/drive/folders/1LZi8MzojusPCbk88dohRRtRpLtX1MACH?usp=drive_link,https://docs.google.com/document/d/1q_9A6H1sHQjYfj6LD7RHDoLIG1ehM5JE/edit?usp=drive_link&ouid=108095918632230478654&rtpof=true&sd=true
+NqrylaB,WOpeELv,2026-04-12 2:13:35,2025-07-27,manufacture of the medicinal extracts for use in the pharmaceutical industries,Saber Fayez Hendawy,4,Needs Further Evidence ,"TO CONFIRM TRL 6 (currently at TRL 5):
+
+Independent third-party analytical report — CoAs are self-generated (ASRT letterhead). Need at least one extract validated by an accredited external lab.
+EDA certificate type clarification — are these marketing authorizations or analytical conformity certificates?
+Scale-up failure mode documentation — what challenges were encountered during transfer from NRC lab to ATOS Pharma, and how were they resolved?
+
+TO CONFIRM TRL 7 (after TRL 6 is confirmed):
+
+Multi-batch production records — minimum 3 batches per product with batch numbers, dates, input quantities, and CoAs
+EDA status for Vitex and Hedera — conformity certificates present for 4 of 6 extracts; status of remaining 2 unknown
+Hypericum yield clarification — 250 kg input → 5 kg extract (50:1 ratio) vs. Solidago 5:1 and Hedera 6:1. Why the disparity?
+
+TO ADVANCE MRL BEYOND 3 (currently at MRL 3):
+
+Manufacturing risk plan — what are the key production risks and mitigation strategies? (required for MRL 4)
+Target cost per kg — for each extract, and current import cost per kg being replaced (required for MRL 4)
+Manufacturing cost model — projected cost of production including materials, solvents, facility time, labor, testing (required for MRL 5)
+Batch yield data — % yield from raw material to finished extract for each product
+GMP certificate for ATOS Pharma facility — PI reports GMP certification but no certificate was submitted
+Supply chain documentation — raw material sources, lead times, supply risks (required for MRL 6+)
+
+CRL: CONFIRMED AS CLAIMED (CRL 1)
+
+No gaps. PI self-assessed CRL 1 and the evidence supports this level.
+
+EVALUATOR NOTES FOR NCTC ATTENTION:
+
+No IP protection in place — no patents, trade secrets, or know-how agreements filed. Manufacturing protocols are unprotected. Recommend IP filing before any commercial engagement or disclosure.
+IP ownership unclear — ATOS Pharma holds 50% co-inventor stake under ASRT funding. Legal review needed to clarify ownership and commercialization rights.
+ATOS Pharma collaboration status — marked as ""Completed"" in IDF. Unclear if this means the partnership is concluded or that the agreed scope was delivered. Verify whether ATOS is available for future production.
+Batch size disparity — Echinacea (90 kg) and Solidago (50 kg) vs. Vitex (4 kg), Hypericum (5 kg), Dandelion (5 kg). May indicate incomplete scale-up for 3 of 6 products.
+",https://drive.google.com/drive/folders/1ohDH9aZql0xWxi-F9sM5FctalGGktHdY?usp=drive_link,https://docs.google.com/document/d/1KbUlXZPXG1j2bzyxEblZ_UITRkJuVn-g/edit?usp=sharing&ouid=108095918632230478654&rtpof=true&sd=true
+OQay8VK,xXN02L9,2026-04-12 4:19:41,2026-04-12,Nano-immobilized Enzymes for detection of milk contamination and Eradication of dairy industry biofilm,Osama Mohamad Mostafa Darwesh,5,Needs Further Evidence ,"TO CONFIRM TRL 4 (currently TRL 3, claimed TRL 4):
+
+Biosensor specificity panel — cross-reactivity testing against Staphylococcus, Listeria, Salmonella, and other common dairy pathogens. LOD (0.51 CFU/mL) and calibration curve are already documented.
+Biosensor response time — how quickly does the MOF-anthocyanin sensor produce a detectable colour change?
+Integration of detection and eradication components — TRL 4 requires components tested together. Currently the biosensor and biofilm eradication are separate parallel experiments with no unified prototype or workflow.
+Scaling challenges documentation — what challenges were encountered during NP synthesis scale-up, MOF preparation, or enzyme production, and how were they addressed?
+
+TO REACH MRL 4 (currently MRL 3, claimed MRL 5):
+
+Manufacturing risk plan — key risks in CuO/ZnO NP biosynthesis (batch variability, Streptomyces fermentation consistency), MOF preparation, and enzyme production, with mitigation strategies
+Target cost per unit — what should the biosensor cost, and what is the benchmark versus conventional methods (ATP bioluminescence, lateral flow, culture methods)?
+Batch production records — minimum 3 independent NP synthesis runs with yield metrics (mg NPs per batch) and inter-batch particle size/PDI consistency
+
+TO REACH MRL 5 (required to reach claimed MRL 5):
+
+Manufacturing cost model — projected cost of production including NP synthesis, MOF preparation, anthocyanin extraction, enzyme production, and quality testing
+Industrial base assessment — identification of potential manufacturing sources for each component
+Production in a relevant environment — demonstration of at least one component outside the NRC laboratory
+
+TO REACH CRL 2 (currently CRL 1, claimed CRL 3):
+
+Market research document — quantified Egyptian dairy processing market size, number of dairy plants, current contamination testing spend, and willingness to adopt new methods
+Competitive landscape analysis — ATP bioluminescence assays, lateral flow immunoassays, PCR-based methods, chemical sanitisers vs. this technology. Price, speed, accuracy comparison.
+Business model hypothesis — licensing to dairy equipment suppliers, direct sales to dairy plants, or service model? What is the revenue model?
+
+TO REACH CRL 3 (required to reach claimed CRL 3):
+
+Dedicated commercial team — who beyond the PI is responsible for sales, business development, regulatory, and finance? A manufacturing partner does not satisfy this requirement.
+Go-to-market strategy document — target customer list, channel strategy, pricing, regulatory pathway for food contact biosensor deployment in Egypt
+Customer discovery records — minimum 5 documented interviews with dairy plant quality managers
+
+EVALUATOR NOTES FOR NCTC ATTENTION:
+
+Publications contradiction is the #1 priority — PI declared ""3 papers"" as outputs but ""No publications"" in Q5.2. Progress Report 3 confirms ""2 papers in press."" NCTC must obtain copies of all papers before advising on IP. If papers describe the MOF biosensor or enzyme cocktail formulation, patentability may be affected.
+IP window closing — project ended May 2025. If the ""in press"" papers have been published without a provisional patent filing, the 12-month grace period may be closing or closed. Treat as urgent.
+No IP protection filed — no patents, trade secrets, or know-how agreements. The MOF-anthocyanin biosensor configuration and enzyme cocktail formulation should be assessed for patentability before any further disclosure.
+Two-component integration — the technology is currently two separate laboratory demonstrations (detection + eradication) without a unifying product concept. NCTC should request a technology translation plan defining the intended product form factor before approving commercialisation support.
+Project completed — momentum risk — with no ongoing partnerships and no IP, the probability of successful transfer decreases as the research period recedes.",https://drive.google.com/drive/folders/14EHKGTOK04JD_EXk1J0RjRjLOeuLnpwV?usp=drive_link,https://docs.google.com/document/d/1pp4hpBlfRogrm-YDZD6gU5slXXDfOTAC/edit?usp=drive_link&ouid=108095918632230478654&rtpof=true&sd=true
+1WXxdxW,QKBBx6l,2026-04-11 19:41:05,2021-08-01,Manufacturing of Disposable Nano-Impedimetric Immunosensor platform for Direct and Quick Vitamin-D Deficiency Detection in Blood ,Rabeay Hassan,6,Needs Further Evidence ,"Verify patent prosecution status — Patent No. 2021/1365 was filed in 2021, now over 4 years pending. Confirm with the Egyptian Patent Office whether the application is under active examination, whether an office action has been issued, and whether any deadlines or maintenance fees are due. A stalled prosecution risks losing the filing.
+Obtain the newer publication — the PI has published a more recent paper in Analytical Methods (Royal Society of Chemistry) on the same Vitamin D platform using a La₂O₃–WO₃@CNT nanocomposite. This post-dates the IDF submission and may contain additional performance data. Request a copy from the PI.
+Confirm patent claim scope vs. publication disclosure — the 2022 Biosensors and Bioelectronics: X paper is open access and describes the full fabrication protocol. Confirm with the PI that the patent claims (filed 2021, before publication) adequately cover the disclosed technology. If the claims are narrower than what was published, some know-how is unprotected.
+Consider joint commercialisation support — same PI (Prof. Rabeay Hassan) submitted both this project and the COVID-19 impedimetric sensor. Both use the same disposable screen-printed electrode platform with different biorecognition elements. A portfolio approach to commercialisation support may be more efficient than treating each project separately.
+
+",https://drive.google.com/drive/folders/1KPIBk8XZ3UNvJmsYlRF17KZAB5UUH5lD?usp=drive_link,https://docs.google.com/document/d/1FG-7bCYJoih1lurjrd88vFmJ_XpAEuCC/edit?usp=drive_link&ouid=108095918632230478654&rtpof=true&sd=true
+M1XPoep,81ppk0P,2026-04-11 18:42:12,2026-03-29,"An Innovative Granular Fusarium-Based Bioherbicide, Field-Validated for Sustainable Broomrape Control in Faba Bean: A Nature-Based Strategy to Enhance Food Security in Egypt",Yasser Mohamed Nour ElDin Shabana,7,Needs Further Evidence ,"ITEMS REQUIRED TO REACH CLAIMED TRL 6 (currently TRL 5):
+
+Failure mode analysis — conditions under which Fusarium activity is reduced or eliminated: soil temperature/moisture thresholds, competing soil microflora, Fusarium viability in storage and after soil application, geographic or seasonal variability
+Quantitative statistical efficacy data — % Orobanche emergence reduction and % yield improvement vs. control across all trial sites (2019/2020 through 2024/2025) with treatment/control comparison and p-values in tabulated form
+Documented performance limitations — boundary conditions from the multi-year field trials
+
+ITEMS REQUIRED TO REACH CLAIMED MRL 8 (currently MRL 3):
+
+Batch production records — minimum 3 independent production runs with yield data (kg granules per batch), Fusarium propagule count per gram, and inter-batch consistency
+Cost target data — unit cost for granule production at defined volumes, and cost per feddan of treatment vs. chemical alternatives
+Manufacturing risk register — critical process steps (fermentation, extrusion, drying), potential failure modes, and mitigations
+Manufacturing cost model — projected cost of production including fermentation inputs, carrier materials, extrusion energy, QC testing (required for MRL 5)
+Pilot-scale QC specifications — lot release criteria, process capability data (required for MRL 5)
+Text-based manufacturing documentation — the sole MRL evidence is a video file which cannot be evaluated for batch records. Supplementary text documentation is needed.
+
+ITEMS REQUIRED TO REACH CLAIMED CRL 6 (currently CRL 3):
+
+Business model validation — formal customer commitments, not just a commercialisation plan describing future phases
+Letters of interest from minimum 5 farmers, agricultural cooperatives, or agro-input distributors
+Distribution partner engagement — documented discussions with at least one biofertiliser/biopesticide company
+Regulatory pathway documentation — biopesticide registration status with the Egyptian Ministry of Agriculture, biosafety dossier status, timeline
+Verify patent prosecution status — Patent No. 113/2020 was filed January 2020, now 6+ years pending. Confirm with the Egyptian Patent Office whether the application is under active examination.
+Request text-based MRL documentation — the production line video confirms capability exists, but batch records and QC data are needed in document form to advance MRL assessment.",https://drive.google.com/drive/folders/1lCqRgLkqxi85Pukpwphvght49Mida8SP?usp=drive_link,https://docs.google.com/document/d/14phte8kmcWk_wcS5T7n9jUZKfQQmlV8f/edit?usp=drive_link&ouid=108095918632230478654&rtpof=true&sd=true
+YjPxLg5,44NLRbA,2026-04-11 2:32:18,2026-04-11,Localization of Prosthetic lower limb,Ahmed; A; A. El-Sabbagh; Elsabbagh; El Sabbagh; Moneeb Elsabbagh,8,Needs Further Evidence ,"ITEMS REQUIRED TO REACH CLAIMED TRL 6 (currently TRL 5, claimed TRL 3 — PI under-claims):
+The PI claimed TRL 3 but evidence supports TRL 5. TRL 6 is Partially Met. To fully confirm TRL 6:
+
+Formal failure mode analysis — document conditions under which the carbon fiber ESR foot fails structurally or functionally: body weight limits, activity level boundaries (K-level range), terrain performance, fatigue life under sustained ambulatory use
+Expanded clinical testing — GAIT lab testing on one volunteer amputee is documented. TRL 6 requires minimum 3–5 transtibial amputees across different K-levels with documented outcomes, user feedback, and comfort/fit assessment. Ethics approval is already in place.
+Full ISO 22,675 pass/fail report — the ASRT Progress Report shows test curves but does not provide explicit pass/fail determination against all four test phases (static proof, static ultimate, cyclic, final static proof) with acceptance criteria
+
+ITEMS REQUIRED TO CONFIRM MRL 4 (currently MRL 3, claimed MRL 7):
+
+Target cost per finished prosthetic foot — the ASRT report includes die set costs (EGP 50,000–60,000) and an action plan costing 7 additional sizes (EGP 770,000), but these are tooling investment estimates. MRL 4 requires unit production cost: what does one complete assembled foot cost at bench scale, and what is the target vs. imported ESR foot price (>5,000 USD per the publication)?
+Manufacturing risk register — critical process steps in the vacuum bagging / RTM chain (resin void formation, fiber misalignment, delamination, cure cycle control), potential failure modes, and mitigations
+Batch production records — minimum 3 independent production runs with yield data, QC dimensional acceptance results, and inter-unit consistency metrics
+
+ITEMS REQUIRED TO REACH MRL 5–7 (to reach claimed MRL 7):
+
+Manufacturing cost model — projected cost of production including carbon fiber fabric, epoxy resin, facility time, CNC machining of adaptors, assembly labour, and QC testing (required for MRL 5)
+Production in a relevant environment — demonstration outside the university lab, e.g., at an industrial partner facility with RTM capability (required for MRL 5–6)
+Supply chain documentation — sources for carbon fiber biaxial fabrics (the progress report notes these are not available in the Egyptian market in the required grade), epoxy systems, and metallic adaptors (required for MRL 6)
+Pilot production batch — at least one complete batch of multiple sizes produced on the RTM machine with documented process parameters and QC results (required for MRL 7)
+
+ITEMS REQUIRED TO CONFIRM CRL 3 (currently CRL 2, claimed CRL 4):
+
+Formal engagement with named licensees — documented contact with new kayan and/or Orthomedics. Letters of intent, expressions of interest, or meeting minutes.
+Go-to-market strategy — who is the customer (hospitals, rehabilitation centres, prosthetics clinics, NGOs, government procurement)? What is the distribution channel? Direct sales or through existing prosthetics distributors?
+
+ITEMS REQUIRED TO REACH CRL 4 (to reach claimed CRL 4):
+
+Written business plan — the PI claims to have one but it was not submitted. Must include: market sizing (amputee population in Egypt, the publication cites 600M–1B LE import bill), cost-to-serve analysis, supply chain for carbon fiber, distribution model, and investment requirements
+Customer validation — documented feedback from at least 5 potential buyers (hospitals, rehabilitation centres, prosthetics clinics, or government procurement bodies)
+
+ITEMS FOR ASRT/NCTC FOLLOW-UP:
+
+IP — URGENT — no patent filed. Technology publicly disclosed October 2023 (>2.5 years ago). The 12-month grace period has expired for most jurisdictions. NCTC must urgently consult with Ain Shams university and a patent attorney to assess: utility model filing in Egypt, industrial design registration for the foot geometry, and trade secret protection for undisclosed manufacturing process details not in the paper (e.g., specific layup sequences, cure parameters, die geometry).",https://drive.google.com/drive/folders/1muPscSGjAGSm5ul8VXpc0p-BAMahULwl?usp=drive_link,https://docs.google.com/document/d/18uc1smgMP47HftunqiZYZDyDhVCxMOPG/edit?usp=drive_link&ouid=108095918632230478654&rtpof=true&sd=true
+J1q0DXY,7R9Naa6,2026-04-10 1:02:33,2026-04-09,The Prototypes of  Multi-Effect Vacuum  Membrane Distillation for Water Desalination ,Elham Mohamed Aboelfetouh ElZanati,9,Needs Further Evidence ,"To confirm TRL 6:
+
+Failure mode analysis — documented identification of failure modes for critical components: membrane degradation/fouling, condenser scaling, vacuum pump failure, heat exchanger performance loss, piping corrosion under vacuum and salt exposure. What failed or degraded during prototype testing, and how was it addressed?
+
+To confirm TRL 7:
+
+Qualification testing at a real deployment site — the prototype must be installed and operated at a real water source (coastal, brackish, or industrial) under field conditions
+Long-duration operational data — continuous operation over weeks/months: water quality output, membrane fouling cycles, energy consumption, maintenance events
+User/operator acceptance testing — documented feedback with defined acceptance criteria and pass/fail
+
+To confirm TRL 8 (claimed level):
+
+Formal qualification test reports — system tested in final form against every design specification with pass/fail
+Manufacturing process validation — evidence that the production process consistently produces systems meeting spec
+Regulatory or standards compliance — relevant Egyptian or international water quality and equipment standards
+
+ITEMS REQUIRED TO REACH CLAIMED MRL 8 (currently MRL 3, claimed MRL 8):
+
+Detailed manufacturing cost breakdown — LE 350,000 is a single top-level figure. Need Bill of Materials: membrane modules, holders, condenser, vacuum pump, piping, instrumentation, assembly labour, QC (required for MRL 4)
+Manufacturing risk register — critical process steps, potential failure modes (membrane defects, vacuum leaks, weld quality, seal integrity), mitigations (required for MRL 4)
+Target cost per m³ of desalinated water — operating cost benchmark vs. RO at equivalent capacity (required for MRL 4)
+Manufacturing cost model at defined volumes — 1, 5, 10, 50 units (required for MRL 5)
+Supply chain documentation — sourcing for hydrophobic PVDF membranes (locally developed vs. imported), vacuum pumps, heat exchangers (required for MRL 6)
+Pilot production batch — minimum 3 systems with QC and inter-unit consistency (required for MRL 7)
+Pilot line capability — repeatable production process with cycle time, yield, QC acceptance criteria (required for MRL 8)
+
+
+ITEMS FOR ASRT/NCTC FOLLOW-UP:
+
+Funding source: STDF, not ASRT — this project was funded by STDF and NRC (project codes 552 and 21802), not by ASRT. NCTC should verify whether STDF has any first-right-of-refusal or reporting obligations for commercialization of STDF-funded inventions before proceeding with licensing or partnership facilitation.
+
+Membrane supply chain — the PI states a ""hydrophobic micro-porous PVDF membrane was locally developed."" If this is proprietary to the PI's lab, it's both an IP asset and a supply chain risk. Clarify whether the membrane is commercially available or requires separate scale-up.
+Solar integration proposal — MSVMD.docx notes a running project to connect with a solar collector. If funded, this differentiates ME-VMD commercially. Track and schedule follow-up evaluation.
+",https://drive.google.com/drive/folders/1shVJaDkZ23vOvr_XwjUeQJzo6Tiy32zB?usp=drive_link,https://docs.google.com/document/d/1jAAxhZ5rm1_zQVTlUfl5J3_5YZ9iLwfy/edit?usp=sharing&ouid=108095918632230478654&rtpof=true&sd=true
+xVrJyRd,xXNr9BE,2026-04-09 6:33:39,2026-04-09,Probiotic  production,Reda Mohamed Elbadawy,10,Needs Further Evidence ,"The uploaded evidence files are not related to TRL, MRL, CRL",https://drive.google.com/drive/folders/1f8AmKWzrqH0Ae9KF-xX4n8xipOSKInhT?usp=drive_link,
+laB6oQN,ja9ZRyY,2026-04-09 8:41:12,2026-04-09,Design and Fabrication of 5 kW Vertical Axis Wind Turbine for Off-Grid Applications,Yehia Bahie-El-Din,11,Needs Further Evidence ,"To confirm TRL 6 (currently Partially Met):
+
+Independent test report — an acceptance test report or operational assessment from the Egyptian Rural Development Company or a third-party evaluator. E3 (PI-authored Arabic brochure) confirms deployment but is not independent verification.
+Failure mode documentation — what failed or degraded during 3+ years of field operation? Blade fatigue, tower resonance, bearing wear, generator issues, foundation settlement. Corrective actions taken.
+
+To confirm TRL 7 (currently Partially Met):
+
+Operational performance data — measured power output at recorded wind speeds from both deployment sites (Ismailia highway and West-West Minia). Capacity factor, operational hours, availability records, commissioning reports. This is the single highest-impact item — if data exists, TRL 7 confirms immediately.
+
+ITEMS REQUIRED TO REACH CLAIMED MRL 7 (currently MRL 3, claimed MRL 7):
+
+Manufacturing risk register — critical process risks for GFRP blade fabrication (fibre orientation, resin mixing, cure cycle, delamination) and steel structure welding (weld defects, dimensional tolerance). This is the only item blocking MRL 4 — cost data (EGP 325,000) already satisfies the cost requirement.
+Full manufacturing file — E3 references a complete file (detailed drawings, technical specs, quality documents) that was not submitted. May confirm MRL 4–5 upon review.
+Manufacturing cost model at production volumes — E4 gives a single cost figure. Need BOM-level breakdown and cost projections at 5, 10, 50 units (required for MRL 5).
+Commercial GFRP fabrication partner — blades are made in-house at BUE. Identify and qualify a commercial composite fabricator for volumes beyond university capacity (required for MRL 5–6).
+Supply chain documentation — sourcing for GFRP materials, steel structural components, generator and power conditioning (required for MRL 6).
+
+ITEMS REQUIRED TO CONFIRM CRL 3 (currently CRL 2, claimed CRL 3):
+
+Formal agreement with installation partner — LOI, MOU, or pilot procurement agreement with the Egyptian Countryside/Rural Development Company with agreed commercial terms, volumes, or licensing pathway.
+Business case — quantitative market sizing for off-grid wind energy in Egypt, competitive pricing analysis at EGP 325,000 vs. European and Chinese alternatives, revenue model, distribution and installation service model.
+
+",https://drive.google.com/drive/folders/12jwS9C6jusHPPebiSVKlPhJ5U3OBMELr?usp=drive_link,https://docs.google.com/document/d/1zziagvFSuhRakuVu8nVvfO7Wca5kD7es/edit?usp=drive_link&ouid=108095918632230478654&rtpof=true&sd=true
+PRpOp0B,pbPrg7V,2026-04-09 8:55:32,2024-06-01,Artificial intelligence Prototype for the diagnosis/stratification/management of Metabolic Dysfunction-Associated Steatohepatitis,marwa matboli,12,Needs Further Evidence ,"OR 2020 publications ([45], [46] in E1/E2) and verify whether the NLR/STING RNA panel (Lnc-SPARCL1-1:2 / miR-6881-5P / HSPD1 / MMP14 / ITGB1) or the EDN1/MAPK3 panel have been publicly disclosed. This directly impacts IP patentability.
+OSU MTA status — the BAP1 plasmid collaboration with Ohio State University has been pending MTA and export control approval since April 2024 (>2 years at submission). ASRT should request a written status update: is the MTA process active or stalled? Has any BAP1 experimental work been conducted without formal MTA? If the MTA is denied, what is the fallback plan?
+Co-inventor IP chain — three co-inventors are at North American institutions (University of Alberta ×3, Ohio State ×1). Both universities likely have institutional IP policies that assert ownership over faculty inventions. ASRT should request confirmation that IP assignment agreements are in place or in progress.
+JESOR 2025 grant IP clauses — confirm whether the ASRT grant terms (EGP 4,000,000) impose IP ownership obligations or first-right-of-refusal on commercialization outcomes before any licensing discussions.",https://drive.google.com/drive/folders/1_DCWZo_7YLzCXVDQiuka5wq791dmQhyA?usp=drive_link,https://docs.google.com/document/d/1zkFIIJOYXQNjYJMocEQV_H4oM_yAHNE8/edit?usp=drive_link&ouid=108095918632230478654&rtpof=true&sd=true
+YjPad5J,pbPdbZb,2026-04-09 9:39:47,2026-04-07,Development of new LED bulb with better efficient and better quality of light ,Mohsen Ghali,13,Needs Further Evidence ,The evidence uploaded for TRL and MRL and CRL was just a photo of the product ,https://drive.google.com/drive/folders/1D045klxfdlMvjHqzeBQ3qGIgMwU4zUI1?usp=drive_link,
+laBrRBk,ja9ZRyY,2026-04-09 9:40:02,2026-04-09,Design and Fabrication of 10 kW Horizontal Axis Wind Turbine for off-Grid Applications,Yehia Bahi-El-Din,14,Needs Further Evidence ,"To confirm TRL 6 (currently Partially Met):
+
+Independent test report — an acceptance report or commissioning record from the Egyptian Countryside Development Company. E2 (PI-authored Arabic brochure) confirms installation but is not independent verification.
+Failure mode documentation — observed or anticipated failures from field operation: blade fatigue/delamination, tower resonance, bearing wear, generator weatherproofing.
+
+To confirm TRL 7 (currently Partially Met):
+
+Operational performance data — measured power output at recorded wind speeds from the West-West Minia deployment site. Capacity factor, operational hours, availability records. If data exists, TRL 7 confirms immediately.
+
+ITEMS REQUIRED TO REACH CLAIMED MRL 7 (currently MRL 3, claimed MRL 7):
+
+Manufacturing risk register — critical process risks for GFRP blade fabrication and steel structure welding. Only item blocking MRL 4 alongside the cost clarification below.
+Per-unit production cost target — E3 provides prototype cost (EGP 590,000) with component breakdown. MRL 4 requires a mass production unit cost estimate, not a one-off prototype cost.
+Local content reconciliation — E2 states 70% locally manufactured; E3 states ~50%. These conflict and must be resolved with a component-by-component breakdown.
+Manufacturing file — E2 references a complete manufacturing file (drawings, specs, quality docs) not submitted. May confirm MRL 4–5.
+Commercial fabrication partner — blades are made in-house at BUE. Identify a commercial GFRP fabricator for production volumes (required for MRL 5–6).
+
+CRL — ACCURATELY CLAIMED (claimed CRL 2, assessed CRL 2):
+
+Formal agreement with deployment partner — convert the MoU with Egyptian Countryside Development Company into a documented commercial agreement (LOI, pilot procurement). Confirms CRL 3.
+Customer engagement records — meeting notes or LOIs from at least two prospective buyers (petroleum companies, farm operators, remote community developers).
+Business case — market sizing for off-grid wind at EGP 590,000 prototype cost vs. imports.
+
+ITEMS FOR ASRT/NCTC FOLLOW-UP:
+
+IP — CRITICAL — no patent filed despite prototype deployment at an external site since 2021. Same issue as the 5 kW VAWT from the same PI. NCTC should handle both projects' IP assessments together.",https://drive.google.com/file/d/1lwRnBnq8YkxFaHgJVDOiZF0ACEPPpa6e/view?usp=drive_link,https://docs.google.com/document/d/11pSKfxrm10H-T8GwUkCkpr4N72oBVC8L/edit?usp=drive_link&ouid=108095918632230478654&rtpof=true&sd=true
+YjPWJpd,NpBD2Gj,2026-04-09 13:11:34,2025-09-18,"An integrated, sustainable system, method, and device for producing organic fertilizer using biotechnology",Eman Alaaeldin Abdelfattah,15,Needs Further Evidence ,"Evidence Quality Issues (must be resolved first):
+
+Resubmit E4 (Commercial Validation Report) with actual data — the submitted version contains placeholder text ""[Insert estimated tons, 250 tons]"" in the production volume field. An unfinished document cannot be evaluated. All commercial metrics in E4 (92% customer satisfaction, 550 clients, 12 large-scale farms, 18 governorates) must be supported by records or clearly marked as estimates.
+Resubmit E2 (Technical Qualification Report) with actual certificates — the ""Certificates"" section contains only a heading with no documents attached. Attach the Ministry of Agriculture registration certificate (P.U.30; O.F.67; OFIIUIEL26) and any independent laboratory analysis reports.
+Correct E3 QC report numbering — the QC report cites patent number EG/P/2025/1235 as the Ministry of Agriculture registration number. The correct MoA numbers are P.U.30; O.F.67; OFIIUIEL26. Resubmit corrected version.
+
+Technology Verification (critical for TRL assessment):
+
+Clarify the AI/DMI component status — E2 describes the system as ""AI-Enabled"" with a ""Digital Maturity Index"" but also states the AI framework is ""currently operating on a hypothetical AI framework due to resource constraints."" Is the AI/IoT monitoring system functional and deployed, or is it planned? This directly determines whether the technology is a ""smart bioreactor"" (as marketed) or a conventional bioreactor with sensors.
+Independent site verification — provide a commissioning report, independent inspection record, or third-party performance data from at least one operational site (Cairo University campus, Al-Moghra, or Wadi El-Natrun). Required data: system throughput (kg/day input, kg/day output), BSF conversion efficiency, larval biomass yield, batch cycle time.
+Failure mode documentation — document any system failures, maintenance events, or operational challenges encountered during deployment. What has gone wrong and how was it fixed?
+
+Manufacturing Verification (critical for MRL assessment):
+
+Production cost data — per-unit cost breakdown for producing one standard batch of bio-fertilizer. Include input costs (organic waste sourcing, BSF colony maintenance, enrichment materials), processing costs (energy, labour, equipment depreciation), and packaging/distribution costs.
+Manufacturing risk register — key failure modes: larval inoculation batch variability, hermetic chamber seal integrity, DMI/PLC control system faults, substrate moisture conditioning, contamination risk. Documented mitigations for each.
+Confirmed production volume — replace the E4 placeholder with actual batch production records. How many tons have been produced to date, in how many batches, over what time period?
+
+Commercial Verification (critical for CRL assessment):
+
+""Eco Green"" company registration — is this a registered legal entity? Provide commercial registration certificate if it exists. If it's only a brand name, clarify the legal entity through which commercial sales will occur.
+Customer/client documentation — E4 claims 550 clients across 18 governorates. Provide: (a) a sample of 5–10 signed delivery receipts or invoices; (b) the pre-order waitlist with named farmers; (c) any B2B correspondence with the waste management firm or food processing factories mentioned.
+Institutional commercialisation approval status — E4 states commercial sale is pending ASRT and Cairo University approval. What is the current status? Has the approval been requested? What is the expected timeline? This is the primary bottleneck — without it, no sales can proceed regardless of product readiness.
+
+IP and Governance (must be resolved before any commercialisation discussion):
+
+IP ownership agreement — formal document defining the Cairo University / ASRT / PI ownership split, commercial rights, and revenue-sharing arrangement for patent EG/P/2025/1235.
+Conflict-of-interest disclosure — PI holds a concurrent role as Project Manager at ASRT (Nov 2022–present per CV) while submitting as PI to ASRT's funding programme. Provide confirmation that this dual role has been disclosed and managed per applicable ASRT conflict-of-interest policy.",https://drive.google.com/drive/folders/1pBun3ZPXwMSpy90prprmUcvanaUGgTyF?usp=drive_link,
+M1XExAg,xXNr9BE,2026-04-09 8:11:07,2026-04-10,FibroScan  for Diagnosis of Fatty Pancreas,Reda Mohamed Elbadawy,,Not Initiated ,,,
+6DL25ve,A7bKkpB,2026-04-09 13:35:10,2025-07-06,Formulation and Evaluation of Intranasal Glucagon-Like Peptide-1 Receptor Agonist-Loaded Nanoparticle System for Enhanced Bioavailability and Cognitive Disorder Studies,Ahmed Hassen Elshafeey,,Not Initiated ,,,
+ArzLZ5z,LZM79bz,2026-04-09 14:16:50,2023-11-20,"Mitigation of Agricultural effects in Mediterranean soils and wetlands: Bioremediation technologies, environmental and economic benefits",Hoda Soussa,,Not Initiated ,,,
+bZq748E,EkbdbXN,2026-04-09 15:29:46,2026-04-09,Transition to Healthy Mediterranean Functional Food via Integrating Mushroom Beta-glucans and Proteins: Promoting Body Homeostasis After Stress-Related Health Problems,Nehal EL-Deeb,,Not Initiated ,,,
+Qo1rlB7,KYBV5VX,2026-04-09 22:50:16,2026-04-10,New Prototype Containing Nano Optical Sensor for Follow up the Liver Cancer Disease During and After Treatment of Patient,Mohamed Said Attia,,Not Initiated ,,,
+rD528Jp,VL1lz4J,2026-04-10 17:39:11,2024-03-10,آليات قتل البلهارسيا والقضاء على الأورام الخاصة بحمض الأراكيدونيك لبدء إنشاء وتشغيل شركة مصرية لإنتاجه الصناعي,"Rashika El Ridi, Ph.D., D.Sc.",,Not Initiated ,,,
+VpGDp1j,2ExL9LV,2026-04-11 3:04:01,2022-06-01,"التغيرات الجينية المحورية للسيتوكينات في أنسجة مرضى سرطان الثدي تتنبأ بالنمط الظاهري للمرض: التحقق السريري من خلال الذكاء الاصطناعي وتكنولوجيا الشبكات العصبية  """,Mona Mostafa Mohamed,,Not Initiated ,,,
+5XbVvVP,XxBYN7e,2026-04-11 8:52:45,2025-01-21,طريقة تكنولوجية جديدة فعالة و اقتصادية لٳسترجاع المكونات البترولية العضوية وفصل الملوثات المشعة و الخطرة من المياه الناتجة من ٳستخراج خام البترول بٳ ستخدام مادة ثنائي البروبيلين جلايكول, Rehab Osman Mohamed El-Sayed Abdel Rahman,,Not Initiated ,,,
+aO9k27b,XxBMAOe,2026-04-11 15:37:29,2026-04-11,Design and Manufacturing of Impressed Current Cathodic Protection Systems of Navy Ships,Ibrahim Mohamed Ghayad,,Not Initiated ,,,
+OQaglak,lblllpX,2026-04-11 19:30:13,2026-04-11,Mimicking biodiversity of coral reefs using soft robots ,Ahmed G. Radwan,,Not Initiated ,,,
+Arz0BNz,xXNN40r,2026-04-11 19:55:47,2025-01-01,NOVel Antimicrobial coatings and PACKaging in the Mediterranean,Prof.Dr. Faten Mohamed Ibrahim,,Not Initiated ,,,
+vXMpyKv,XxBMAOe,2026-04-11 20:08:21,2026-04-11,تصميم وتصنيع أنظمة الحماية الكهروكيميائية من الحشف لسفن القوات البحرية,Emad Mohamed Ewais,,Not Initiated ,,,
+RWxgr2p,GxBBERz,2026-04-11 22:11:58,2026-04-11,Arterial balloon with variable pressures,Mohammad Abdalla Eltahlawi,,Not Initiated ,,,
+DqBYLjp,vGxx7jl,2026-04-12 0:32:59,2025-06-01,Fig Waste Into Green Ultra-Resilient Eco-coatings,Waleed Fouad Abobatta,,Not Initiated ,,,
+aO9gyVE,eqx9rbO,2026-04-12 10:31:51,2026-04-11,Assessment of the Potentiality of Natural H2 in Egypt,Soha Hassan,,Not Initiated ,,,
+RWxa7KJ,q4EjKg2,2026-04-12 12:01:50,2022-01-01,CinemaTech Incubator,Adly Thoma,,Not Initiated ,,,
+J1qZ7Pz,VL1lz4J,2026-04-12 15:45:57,2024-02-12,"Arachidonic Acid Schistosomicidal and Tumoricidal Mechanisms, a Ground for Startup of an Egyptian Company for its Industrial Production ","Rashika El Ridi, Ph.D., D.Sc.",,Not Initiated ,,,
+VpGXvz6,ja955ya,2026-04-12 17:57:06,2013-06-15,Technology of Wheat Storage in Medium Capacity Silos 400–500 Ton,Prof. mohamed Mostafa El-kholy,,Not Initiated ,,,
+7XqO7Az,ja955ya,2026-04-12 19:25:54,2023-04-06,Smart Natural Packaging Films for Food Handling Applications (Shelf Life & Spoilage Indicators),Mohamed Mostafa el-kholy,,Not Initiated ,,,
+DqBovkE,lblY6DW,2026-04-12 22:34:20,2021-03-15,"Multidisciplinary between Basic Science (Modelling and optimization), Wastewater treatment, and Chemistry",Ahmed Goma Radwan ,,Not Initiated ,,,
+yXMbAE0,RGBbBM9,2026-04-13 0:40:42,2026-01-31,"ImmunyFyMe: A Smart Multifactorial Platform for Automated Immune-Based Decision Support in Diagnosis, Prognosis, and Research",Mohamed Labib Salem,,Not Initiated ,,,
+o9EjllM,RGBkjNv,2026-04-13 13:42:15,2025-07-14,"Enhancement of Sustainable Farming Systems within Mediterranean Wetlands for Conservation and Coexistence, Halophyte-Driven Innovation for Sustainable Farming in Mediterranean Wetlands (HALO-FORCE)",Hassan Mohamed El Shaer,,Not Initiated ,,,
+NqrZOgW,ja9v2VY,2026-04-13 14:03:05,2026-04-13,Inhibition of surface receptors endocytic pathway  as  common anticancer and antiviral targets, Mohamed Hessien,,Not Initiated ,,,
+RWxAj04,ja9zOZR,2026-04-13 20:04:39,2026-04-13,Design of Point-of-Care Diagnostics for Biomarkers and DNA Detection in Biological Fluids Based on Electrochemical and Optical Bio/Sensors,Amr Mohamed Mahmoud Mohamed,,Not Initiated ,,,
+M1XWWb0,kdRrN0r,2026-04-13 21:15:45,2023-06-04,Pilot plant for producing ballistic ceramic tiles,Ehab Mohamed Abdelbary ,,Not Initiated ,,,
+EqK4AM2,EkbgArA,2026-04-14 9:05:46,2026-01-15,"Virtual screening, molecular modeling and experimental validation targeting oncogenic proteinsP38gamma and PI3K kinase as a therapeutic agent against hepatocellular carcinoma cell line.",Aya Saeed Abdallah Ali,,Not Initiated ,,,
+laBPpgX,vGxp51A,2026-04-14 9:39:14,2026-04-14,Fabrication of RO membrane element,Hosam Ahmed Shawky,,Not Initiated ,,,
+kblVqO1,LZMg2bG,2026-04-14 9:41:28,2024-05-30,Edventures ,Amr Elabassy,,Not Initiated ,,,
+aO9b1Lq,ZjRyR2y,2026-04-14 11:21:05,2025-01-12,AURKA Silencing via CRISPR/Cas9: An emerging therapeutic approach to suppress HepatocellularCarcinoma,Noha Samir Mohamed taib,,Not Initiated ,,,
+8NzqQvl,ODBexvp,2026-04-14 19:20:43,2024-04-06,Optimizing aquaponics as an environmentally friendly system for sustainable food production using Internet Of Things (IOT).,Alaa Gadelkarim Mahmoud Osman,,Not Initiated ,,,
+DqKBax5,aQrXQQv,2026-04-14 20:23:59,2026-04-14,Ratoon Rice,Mahmoud Gaballah,,Not Initiated ,,,
+GeK6yjO,1A2zkAO,2026-04-14 20:42:14,2026-04-14,A plant-based alternative to animal gelatin.,Hanaa Abd El Baky,,Not Initiated ,,,
+aOe58gv,obVZg5X,2026-04-15 5:48:42,2026-04-15,technology package for free lactose milk,Korany A. Ali,,Not Initiated ,,,
+NqD7ODB,gDNPp9O,2026-04-15 10:17:33,2024-04-15,A Novel Hybrid Hollow-Fiber Membrane Distillation System for Simultaneous Li and Freshwater Recovery,Hamdy Maamoun Abdel-Ghafar Hefny,,Not Initiated ,,,
+2jBPr1j,rjr8Br5,2026-04-15 12:13:49,2023-10-13,تطبيقات التكنولوجيا الحيوية لتعظيم العائدالأقتصادي للخيول,Karima Fathy Mahrous,,Not Initiated ,,,
+dbNlVYr,81pXx1o,2026-04-16 7:31:34,2022-08-22,Egyptian National HPC grid,Hanan Ali Hassan,,Not Initiated ,,,
+zENZapg,81pXx1o,2026-04-16 8:20:53,2026-04-16,Hanan Ali Hassan,Hanan Ali Hassan,,Not Initiated ,,,
+X5rML8g,kdRLajM,2026-04-16 11:09:30,2026-04-16,Diversity of Bacillus thuringiensis and its insecticidal genes isolated from Egyptian soils,Noha Mohamed Mokhtar Ashry,,Not Initiated ,,,
+pedPBXZ,zxQVRXg,2026-04-16 13:58:34,2026-04-16,Construction of reduced size reverberant chamber for acoustic measurements in industrial applications,Tarek Mohamed El-Basheer ,,Not Initiated ,,,
+1Wkbljl,q4E6OY5,2026-04-16 16:34:52,2026-04-16,LunaLuz Al-Mora ,Hebat-Allah Sarhan Abd-Allah Tohamy,,Not Initiated ,,,
+YjRo8q5,QKBBx6l,2026-04-16 18:30:57,2026-03-13,Multiplexed Electrochemical Biosensing Platform Based on a SmVO₄/Y₂(MoO₄)₃@MXene Nanocomposite for the Simultaneous Detection of Four Different Breast Cancer-Associated Protein Biomarkers,Rabeay Hassan,,Not Initiated ,,,
+7Xb46z6,WOpxMyQ,2026-04-16 21:57:14,2026-04-16,Textile bars Reinforcing Some Concrete Applications “TexCrete” ,Manar Yahia Ismail Abd El-Aziz,,Not Initiated ,,,
+yXNeK4B,LZMRM4v,2026-04-16 22:05:12,2024-01-01,Exploring  and assembling of rhizomicrobiome and elucidation the mechanism and function  of rhizobacteria to enhance the crop tolerance to salinity.,Amr Mahmoud Abdelgawad,,Not Initiated ,,,
+jeb5q8Q,BzbMREN,2026-04-17 1:01:48,2026-04-17,Climate-ecological evolution process and civilization evolution since the last glacial in Yellow and Nile river Delta.,Ahmed Saleh,,Not Initiated ,,,
+Eq5Njv4,obVre0e,2026-04-17 9:09:42,2021-12-07,Natural Product-Based Nanomedicine in the Alleviation of Neurocognitive Impairment Induced by Chemotherapy,Fadia Salah Youssef,,Not Initiated ,,,
+2jB7eQV,KYB7MA7,2026-04-17 9:53:01,2024-03-20,The role of gut microbes and host interactions on feed efficiency in broilers,Mahmoud Mohamed Khalil,,Not Initiated ,,,
+M1DQZkk,44KakXk,2026-04-18 12:50:39,2022-08-13,Prospecting Anti-Cancer Super Macrolides Based on Biodiversity of Sponge-Associated Actinomycetes,Usama Ramadan Abdelmohsen,,Not Initiated ,,,
+o9D8rDN,zx0ypb0,2026-04-19 8:55:41,2024-01-14,Utilization of Solar Energy for Covering the Electric Loads of the Model Farm in El-Moghra Desert,Essam Elshenawy,,Not Initiated ,,,

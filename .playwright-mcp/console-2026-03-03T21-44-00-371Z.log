@@ -1,0 +1,208 @@
+[  266291ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  268307ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  269514ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  271014ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  272244ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  284514ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  292744ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  299310ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  305388ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  311050ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  316381ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  321422ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=a254HnSwLWJsNUQ3UkHtT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[  401897ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  402010ms] Error: [next]/internal/font/google/geist_a71539c9.module.css:26:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  24 |   font-display: swap;
+  25 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/geist/v4/gyByhwUxId8gMEwcGFWNOITd.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 26 |   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+     |         ^
+  27 | }
+  28 | @font-face {
+  29 |     font-family: 'Geist Fallback';
+
+Import map: Resolved by import map
+
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a71539c9.module.css
+    [next]/internal/font/google/geist_a71539c9.js
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: [next]/internal/font/google/geist_a71539c9.module.css:26:9)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at Object.getCompilationErrors (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1008:59)
+    at DevBundlerService.getCompilationError (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/dev/next-dev-server.js:706:42)
+    at DevServer.findPageComponents (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/dev/next-dev-server.js:676:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/base-server.js:1733:26)
+[  402072ms] [ERROR] [next]/internal/font/google/geist_a71539c9.module.css:26:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  24 |   font-display: swap;
+  25 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/geist/v4/gyByhwUxId8gMEwcGFWNOITd.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 26 |   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+     |         ^
+  27 | }
+  28 | @font-face {
+  29 |     font-family: 'Geist Fallback';
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a71539c9.module.css
+    [next]/internal/font/google/geist_a71539c9.js
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b3fb3b5f._.js:1920
+[  402072ms] [ERROR] [next]/internal/font/google/geist_mono_8d43a2aa.module.css:26:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  24 |   font-display: swap;
+  25 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/geistmono/v4/or3nQ6H-1_WfwkMZI_qYFrcdmhHkjko.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 26 |   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+     |         ^
+  27 | }
+  28 | @font-face {
+  29 |     font-family: 'Geist Mono Fallback';
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_8d43a2aa.module.css
+    [next]/internal/font/google/geist_mono_8d43a2aa.js
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b3fb3b5f._.js:1920
+[  412527ms] [ERROR] [next]/internal/font/google/geist_a71539c9.module.css:26:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  24 |   font-display: swap;
+  25 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/geist/v4/gyByhwUxId8gMEwcGFWNOITd.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 26 |   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+     |         ^
+  27 | }
+  28 | @font-face {
+  29 |     font-family: 'Geist Fallback';
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a71539c9.module.css
+    [next]/internal/font/google/geist_a71539c9.js
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b3fb3b5f._.js:1920
+[  412527ms] [ERROR] [next]/internal/font/google/geist_mono_8d43a2aa.module.css:26:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  24 |   font-display: swap;
+  25 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/geistmono/v4/or3nQ6H-1_WfwkMZI_qYFrcdmhHkjko.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 26 |   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+     |         ^
+  27 | }
+  28 | @font-face {
+  29 |     font-family: 'Geist Mono Fallback';
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_8d43a2aa.module.css
+    [next]/internal/font/google/geist_mono_8d43a2aa.js
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b3fb3b5f._.js:1920
+[  501477ms] [ERROR] [next]/internal/font/google/geist_a71539c9.module.css:26:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  24 |   font-display: swap;
+  25 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/geist/v4/gyByhwUxId8gMEwcGFWNOITd.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 26 |   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+     |         ^
+  27 | }
+  28 | @font-face {
+  29 |     font-family: 'Geist Fallback';
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a71539c9.module.css
+    [next]/internal/font/google/geist_a71539c9.js
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b3fb3b5f._.js:1920
+[  501477ms] [ERROR] [next]/internal/font/google/geist_mono_8d43a2aa.module.css:26:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  24 |   font-display: swap;
+  25 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/geistmono/v4/or3nQ6H-1_WfwkMZI_qYFrcdmhHkjko.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 26 |   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+     |         ^
+  27 | }
+  28 | @font-face {
+  29 |     font-family: 'Geist Mono Fallback';
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_8d43a2aa.module.css
+    [next]/internal/font/google/geist_mono_8d43a2aa.js
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_b3fb3b5f._.js:1920
+[  569416ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  569459ms] ReferenceError: Geist is not defined
+    at module evaluation (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/_ce9a95c8._.js:15:19)
+    at instantiateModule (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/[turbopack]_runtime.js:740:9)
+    at getOrInstantiateModuleFromParent (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/[turbopack]_runtime.js:763:12)
+    at Context.esmImport [as i] (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/[turbopack]_runtime.js:228:20)
+    at module evaluation (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/[root-of-the-server]__14be17a3._.js:14:47)
+    at instantiateModule (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/[turbopack]_runtime.js:740:9)
+    at getOrInstantiateModuleFromParent (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/[turbopack]_runtime.js:763:12)
+    at Context.commonJsRequire [as r] (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/[turbopack]_runtime.js:249:12)
+    at Array.__TURBOPACK__layout__$23$1__ (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/.next/dev/server/chunks/ssr/node_modules_next_dist_f358593f._.js:2551:64)
+    at getLayoutOrPageModule (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:37:6488)
+    at <unknown> (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:37:27408)
+    at <unknown> (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/lib/trace/tracer.js:185:36)
+    at NoopContextManager.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:7062)
+    at ContextAPI.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:518)
+    at NoopTracer.startActiveSpan (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:18093)
+    at ProxyTracer.startActiveSpan (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:18854)
+    at <unknown> (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/lib/trace/tracer.js:154:103)
+    at NoopContextManager.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:7062)
+    at ContextAPI.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:518)
+    at NextTracerImpl.trace (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/lib/trace/tracer.js:154:28)
+    at createComponentTreeInternal (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:37:27245)
+    at <unknown> (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:37:23425)
+    at <unknown> (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/lib/trace/tracer.js:185:36)
+    at NoopContextManager.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:7062)
+    at ContextAPI.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:518)
+    at NoopTracer.startActiveSpan (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:18093)
+    at ProxyTracer.startActiveSpan (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:18854)
+    at <unknown> (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/lib/trace/tracer.js:154:103)
+    at NoopContextManager.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:7062)
+    at ContextAPI.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:518)
+    at NextTracerImpl.trace (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/lib/trace/tracer.js:154:28)
+    at createComponentTree (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:37:23332)
+    at getRSCPayload (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:41:30027)
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:63:14)
+    at <unknown> (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:41:58298)
+    at NoopContextManager.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:7062)
+    at ContextAPI.with (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:518)
+    at NextTracerImpl.withSpan (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/server/lib/trace/tracer.js:262:28)
+    at renderToStream (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:41:55386)
+    at renderToHTMLOrFlightImpl (file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC Website V2/website/node_modules/next/dist/compiled/next-server/app-page-turbo.runtime.dev.js:41:43410)
+[  576205ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  576354ms] ReferenceError: geistSans is not defined
+    at RootLayout (about://React/Server/file:///Users/waseemghaly/Documents/PRG/Emad/NCTC/NCTC%20Website%20V2/website/.next/dev/server/chunks/ssr/_ce9a95c8._.js?11:37:27)
+    at resolveErrorDev (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_9212ccad._.js:1894:106)
+    at processFullStringRow (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_9212ccad._.js:2402:29)
+    at processFullBinaryRow (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_9212ccad._.js:2361:9)
+    at processBinaryChunk (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_9212ccad._.js:2470:221)
+    at progress (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_9212ccad._.js:2640:13)
+[  579366ms] [WARNING] The resource http://localhost:3000/_next/static/chunks/src_app_788cd063._.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[  616589ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=DnVuxO4pSbPGeUbVH6Zi8' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
